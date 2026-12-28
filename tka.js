@@ -429,7 +429,7 @@
   }
 
   window.OwlyTKA = {
-    KUNCI, MENIT, TOTAL, DURASI,
+    KUNCI, MENIT, TOTAL, DURASI, benar,
     ambil: baca,
     simpan: simpan,
     hapus: hapus,

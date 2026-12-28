@@ -226,6 +226,89 @@
     return '<div class="tka__rinci-row"><span>' + nama + '</span><b>' + benar + ' / ' + total + '</b></div>';
   }
 
+  /* ---------- Pembahasan & kunci jawaban ---------- */
+  const singkat = c => String(c).split(' ')[0].charAt(0);
+
+  function kunciSingkat(q) {
+    if (q.type === 'table') return q.rows.map(r => singkat(q.cols[r.a])).join(' ');
+    if (q.type === 'multi') return q.answer.map(k => LETTERS[k]).join(', ');
+    return LETTERS[q.answer];
+  }
+
+  function statusSoal(q, v) {
+    if (!T.terjawab(q, v)) return 'kosong';
+    return T.benar(q, v) ? 'benar' : 'salah';
+  }
+
+  const NAMA_STATUS = { benar: 'Benar', salah: 'Salah', kosong: 'Tidak dijawab' };
+
+  function kunciOpsi(q, v) {
+    const kunci = [].concat(q.answer);
+    const dipilih = v == null ? [] : [].concat(v).map(Number);
+    return '<ul class="bahas__opts">' + q.options.map((o, k) => {
+      const betul = kunci.indexOf(k) >= 0;
+      const pilih = dipilih.indexOf(k) >= 0;
+      return '<li class="' + (betul ? 'is-kunci' : pilih ? 'is-salah' : '') + '">' +
+        '<b>' + LETTERS[k] + '</b><span>' + o + '</span>' +
+        '<small>' + [betul ? 'Kunci' : '', pilih ? 'Jawabanmu' : ''].filter(Boolean).join(' · ') + '</small></li>';
+    }).join('') + '</ul>';
+  }
+
+  function kunciTabel(q, v) {
+    const jawab = v || {};
+    return '<div class="tka__tabelwrap"><table class="tka__tabel bahas__tabel">' +
+      '<thead><tr><th scope="col">Pernyataan</th><th scope="col">Kunci</th><th scope="col">Jawabanmu</th></tr></thead><tbody>' +
+      q.rows.map((r, k) => {
+        const ada = jawab[k] != null;
+        return '<tr><td>' + r.t + '</td><td>' + q.cols[r.a] + '</td>' +
+          '<td class="' + (ada && jawab[k] === r.a ? 'is-kunci' : 'is-salah') + '">' + (ada ? q.cols[jawab[k]] : '–') + '</td></tr>';
+      }).join('') +
+      '</tbody></table></div>';
+  }
+
+  function pembahasanHtml(st) {
+    const status = st.soal.map((q, k) => statusSoal(q, st.jawab[k]));
+    return '<section class="bahas">' +
+      '<h2>Kunci jawaban</h2>' +
+      '<p class="bahas__ket">Ketuk nomor untuk membuka pembahasannya.</p>' +
+      '<div class="bahas__kunci">' +
+        st.soal.map((q, k) =>
+          '<button type="button" class="is-' + status[k] + '" data-buka="' + k + '"' +
+            ' aria-label="Soal ' + (k + 1) + ', ' + NAMA_STATUS[status[k]] + ', kunci ' + kunciSingkat(q) + '">' +
+            '<small>' + (k + 1) + '</small><b>' + kunciSingkat(q) + '</b></button>').join('') +
+      '</div>' +
+      '<div class="bahas__kepala"><h2>Pembahasan</h2>' +
+        '<label><input type="checkbox" data-saring> Hanya yang salah atau kosong</label></div>' +
+      st.soal.map((q, k) =>
+        '<details class="bahas__item is-' + status[k] + '" data-item="' + k + '">' +
+          '<summary><b>Soal ' + (k + 1) + '</b><span>' + NAMA_STATUS[status[k]] + '</span></summary>' +
+          '<div class="bahas__isi">' +
+            (q.stimulus ? '<div class="tka__stimulus">' + q.stimulus + '</div>' : '') +
+            '<p class="tka__q">' + q.question + '</p>' +
+            (q.type === 'table' ? kunciTabel(q, st.jawab[k]) : kunciOpsi(q, st.jawab[k])) +
+            (q.explain ? '<div class="bahas__jelas"><b>Pembahasan</b><p>' + q.explain + '</p></div>' : '') +
+          '</div>' +
+        '</details>').join('') +
+    '</section>';
+  }
+
+  function pasangPembahasan() {
+    body.querySelectorAll('[data-buka]').forEach(b => {
+      b.addEventListener('click', () => {
+        const item = body.querySelector('[data-item="' + b.dataset.buka + '"]');
+        item.hidden = false;
+        item.open = true;
+        item.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    const saring = body.querySelector('[data-saring]');
+    saring.addEventListener('change', () => {
+      body.querySelectorAll('.bahas__item').forEach(el => {
+        el.hidden = saring.checked && el.classList.contains('is-benar');
+      });
+    });
+  }
+
   function renderHasil(st) {
     hentikanDetak();
     const h = st.hasil;
@@ -253,8 +336,10 @@
           '<a class="btn-act" href="bank-soal.html"><span>Buka bank soal</span></a>' +
           '<a class="btn-act" href="latihan.html"><span>Kembali ke latihan</span></a>' +
         '</div>' +
-      '</section>';
+      '</section>' +
+      pembahasanHtml(st);
 
+    pasangPembahasan();
     body.querySelector('[data-ulang]').addEventListener('click', () => {
       i = 0;
       renderAwal();
