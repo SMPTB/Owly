@@ -169,16 +169,18 @@
      Dua naskah (Literasi + Numerasi) digabung menjadi satu set, urut
      seperti aslinya: nomor 1–30 Bahasa Indonesia, 31–55 Matematika. */
   const NASKAH_PRETEST = ['pretest-ind', 'pretest-mtk'];
+  const NASKAH_HARD = ['tka-hard-mtk'];
 
   function susunNaskah(pilihan) {
     const mentah = window.SOAL_TKA || [];
     const daftar = Array.isArray(mentah) ? mentah : Object.keys(mentah).map(k => mentah[k]);
     const hasil = [];
-    NASKAH_PRETEST.forEach(id => {
+    const daftarId = pilihan === 'hard' ? NASKAH_HARD : NASKAH_PRETEST;
+    daftarId.forEach(id => {
       const set = daftar.filter(s => s && s.id === id)[0];
       if (!set || !Array.isArray(set.soal)) return;
       const mapel = set.subject === 'mtk' ? 'mtk' : 'ind';
-      if (pilihan && pilihan !== 'semua' && pilihan !== mapel) return;
+      if (pilihan && pilihan !== 'semua' && pilihan !== 'hard' && pilihan !== mapel) return;
       set.soal.forEach(q => {
         hasil.push({
           id: id + '-' + q.n,
@@ -252,9 +254,9 @@
     try { localStorage.removeItem(KUNCI); } catch (e) { /* diblokir */ }
   }
 
-  /* pilihan: 'ind' (30 soal), 'mtk' (25 soal), atau kosong untuk keduanya */
+  /* pilihan: 'ind' (30 soal), 'mtk' (25 soal), 'hard' (30 soal Matematika), atau kosong untuk keduanya */
   function mulai(pilihan) {
-    const bagian = pilihan === 'ind' || pilihan === 'mtk' ? pilihan : 'semua';
+    const bagian = ['ind', 'mtk', 'hard'].indexOf(pilihan) >= 0 ? pilihan : 'semua';
     const sekarang = Date.now();
     const s = {
       v: 1,

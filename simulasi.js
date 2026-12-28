@@ -74,6 +74,7 @@
         '<div class="tka__pilih">' +
           '<button class="tka__pick" type="button" data-pilih="ind"><b>Bahasa Indonesia</b><span>30 soal · 70 menit</span></button>' +
           '<button class="tka__pick" type="button" data-pilih="mtk"><b>Matematika</b><span>25 soal · 70 menit</span></button>' +
+          '<button class="tka__pick" type="button" data-pilih="hard"><b>Matematika · Hard</b><span>30 soal · 70 menit</span></button>' +
         '</div>' +
         '<ul class="tka__aturan">' +
           '<li>Waktu terus berjalan walau halaman ditutup atau ponsel dimatikan.</li>' +
