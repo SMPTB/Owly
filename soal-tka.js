@@ -1570,7 +1570,554 @@ const SOAL_TKA = [
       explain: 'Harapan tiap bagian 125. Merah terlalu sedikit dan biru terlalu banyak.' }
   ]
 }
+,
 
+/* NASKAH 6 · TKA HARD — BAHASA INDONESIA (30 soal), dari buku latihan */
+{
+ "id": "tka-hard-ind",
+ "nama": "TKA Hard · Bahasa Indonesia",
+ "subject": "ind",
+ "tanggal": "Latihan",
+ "asal": "Buku latihan TKA Bahasa Indonesia SMP/MTs",
+ "catatan": "Urutan sesuai naskah.",
+ "soal": [
+  {
+   "n": 1,
+   "type": "pg",
+   "stimulus": "<p><b>Menjelajah Sejarah Lewat Ruang ImersifA</b></p><p>Museum Nasional terus berkembang mengikuti zaman dengan menghadirkan berbagai inovasi. Inovasi tersebut bertujuan mengenalkan budaya secara modern kepada masyarakat. Pengunjung diajak belajar melalui cara yang berbeda dan menyenangkan. Museum tidak lagi sekadar ruang pamer, tetapi menjadi ruang belajar interaktif. Suasana edukatif dikemas lebih menarik dan imajinatif.</p><p>Salah satu inovasi unggulan adalah Ruang ImersifA. Ruang ini memanfaatkan teknologi imersif modern berbasis visual interaktif. Pengunjung merasa terlibat langsung dalam setiap pertunjukan yang disajikan. Ruang ImersifA terletak di Gedung A, Jakarta Pusat. Ukuran ruangan sangat luas dengan teknologi video mapping menyeluruh.</p><p>Setiap pertunjukan berlangsung selama tiga puluh menit. Proyeksi visual ditampilkan ke seluruh sudut ruangan. Lantai dan dinding berfungsi sebagai layar pertunjukan. Gambar bergerak tampil serempak dan dinamis. Pengunjung seolah masuk ke dalam cerita sejarah Indonesia.</p><p>Konten menampilkan sejarah, alam, dan budaya Nusantara. Kehidupan masyarakat tergambar dari masa ke masa. Seni budaya hadir penuh warna dengan iringan musik tradisional modern. Pengalaman visual dan audio terasa kuat serta membekas. Ruang ImersifA menjadi sarana belajar budaya yang menyenangkan dan bermakna.</p>",
+   "question": "Istilah <i>video mapping</i> pada teks merujuk pada teknik ...",
+   "options": [
+    "pemetaan lokasi museum",
+    "penyimpanan video digital",
+    "pembuatan video dokumenter",
+    "menampilkan video di seluruh ruangan"
+   ],
+   "answer": 3,
+   "explain": "Teks menjelaskan proyeksi visual ditampilkan ke seluruh sudut ruangan."
+  },
+  {
+   "n": 2,
+   "type": "multi",
+   "stimulus": "<p><b>Menjelajah Sejarah Lewat Ruang ImersifA</b></p><p>Museum Nasional terus berkembang mengikuti zaman dengan menghadirkan berbagai inovasi. Inovasi tersebut bertujuan mengenalkan budaya secara modern kepada masyarakat. Pengunjung diajak belajar melalui cara yang berbeda dan menyenangkan. Museum tidak lagi sekadar ruang pamer, tetapi menjadi ruang belajar interaktif. Suasana edukatif dikemas lebih menarik dan imajinatif.</p><p>Salah satu inovasi unggulan adalah Ruang ImersifA. Ruang ini memanfaatkan teknologi imersif modern berbasis visual interaktif. Pengunjung merasa terlibat langsung dalam setiap pertunjukan yang disajikan. Ruang ImersifA terletak di Gedung A, Jakarta Pusat. Ukuran ruangan sangat luas dengan teknologi video mapping menyeluruh.</p><p>Setiap pertunjukan berlangsung selama tiga puluh menit. Proyeksi visual ditampilkan ke seluruh sudut ruangan. Lantai dan dinding berfungsi sebagai layar pertunjukan. Gambar bergerak tampil serempak dan dinamis. Pengunjung seolah masuk ke dalam cerita sejarah Indonesia.</p><p>Konten menampilkan sejarah, alam, dan budaya Nusantara. Kehidupan masyarakat tergambar dari masa ke masa. Seni budaya hadir penuh warna dengan iringan musik tradisional modern. Pengalaman visual dan audio terasa kuat serta membekas. Ruang ImersifA menjadi sarana belajar budaya yang menyenangkan dan bermakna.</p>",
+   "question": "Bagaimana cara Ruang ImersifA menyajikan pengalaman belajar kepada pengunjung?",
+   "options": [
+    "Menghadirkan gambar bergerak yang dinamis",
+    "Memanfaatkan lantai dan dinding sebagai layar",
+    "Menyampaikan materi melalui teks bacaan panjang",
+    "Menggunakan proyeksi visual ke seluruh sudut ruangan"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explain": "Ketiganya disebut di paragraf ketiga. Teks bacaan panjang tidak disebut."
+  },
+  {
+   "n": 3,
+   "type": "pg",
+   "stimulus": "<p><b>Menjelajah Sejarah Lewat Ruang ImersifA</b></p><p>Museum Nasional terus berkembang mengikuti zaman dengan menghadirkan berbagai inovasi. Inovasi tersebut bertujuan mengenalkan budaya secara modern kepada masyarakat. Pengunjung diajak belajar melalui cara yang berbeda dan menyenangkan. Museum tidak lagi sekadar ruang pamer, tetapi menjadi ruang belajar interaktif. Suasana edukatif dikemas lebih menarik dan imajinatif.</p><p>Salah satu inovasi unggulan adalah Ruang ImersifA. Ruang ini memanfaatkan teknologi imersif modern berbasis visual interaktif. Pengunjung merasa terlibat langsung dalam setiap pertunjukan yang disajikan. Ruang ImersifA terletak di Gedung A, Jakarta Pusat. Ukuran ruangan sangat luas dengan teknologi video mapping menyeluruh.</p><p>Setiap pertunjukan berlangsung selama tiga puluh menit. Proyeksi visual ditampilkan ke seluruh sudut ruangan. Lantai dan dinding berfungsi sebagai layar pertunjukan. Gambar bergerak tampil serempak dan dinamis. Pengunjung seolah masuk ke dalam cerita sejarah Indonesia.</p><p>Konten menampilkan sejarah, alam, dan budaya Nusantara. Kehidupan masyarakat tergambar dari masa ke masa. Seni budaya hadir penuh warna dengan iringan musik tradisional modern. Pengalaman visual dan audio terasa kuat serta membekas. Ruang ImersifA menjadi sarana belajar budaya yang menyenangkan dan bermakna.</p>",
+   "question": "Gagasan utama paragraf ketiga dalam teks tersebut adalah ...",
+   "options": [
+    "Sejarah Indonesia pada masa lalu.",
+    "Waktu pertunjukan Ruang ImersifA.",
+    "Cara pengunjung masuk ke ruangan.",
+    "Lantai dan dinding menjadi layar pertunjukan."
+   ],
+   "answer": 3,
+   "explain": "Paragraf ketiga membahas penyajian visual di seluruh ruangan, dengan lantai dan dinding sebagai layar."
+  },
+  {
+   "n": 4,
+   "type": "pg",
+   "stimulus": "<img class=\"soal-gambar\" src=\"soal/tka-hard-ind/q4.png\" alt=\"Infografik mitigasi banjir\"><p>Isi infografik Siap Siaga Banjir: (1) perhatikan cuaca di sekitar atau melalui media; (2) cek ketinggian air di pintu air; (3) siapkan sumber resapan air (biopori) di lingkungan; (4) bersihkan dan keruk saluran air yang mampet; (5) tempatkan barang berharga, dokumen, dan persediaan makan ke lokasi lebih tinggi.</p>",
+   "question": "Istilah biopori sesuai infografik tersebut merujuk pada ...",
+   "options": [
+    "Saluran air besar untuk pembuangan.",
+    "Lubang resapan air ke dalam tanah.",
+    "Waduk penampung air hujan.",
+    "Parit buatan dari semen."
+   ],
+   "answer": 1,
+   "explain": "Infografik menyebut biopori sebagai sumber resapan air."
+  },
+  {
+   "n": 5,
+   "type": "multi",
+   "stimulus": "<img class=\"soal-gambar\" src=\"soal/tka-hard-ind/info1.png\" alt=\"Infografik 1\"><img class=\"soal-gambar\" src=\"soal/tka-hard-ind/info2.png\" alt=\"Infografik 2\"><p><b>Cara Mengelola Waktu Belajar–Istirahat Saat Persiapan Ujian:</b> (1) tentukan target dan jadwal belajar; (2) belajar fokus 50 menit, matikan notifikasi; (3) istirahat singkat 10 menit; (4) setelah 3 sesi, jeda panjang 30 menit; (5) evaluasi dan istirahat malam, tutup belajar 1 jam sebelum tidur. Tips: hindari gangguan gawai, lakukan peregangan ringkas, tidur teratur.</p>",
+   "question": "Pilih pernyataan yang menunjukkan hubungan antarinformasi yang logis berdasarkan isi kedua infografik.",
+   "options": [
+    "Penerapan pola belajar 50 menit dan istirahat 10 menit membantu menjaga fokus, sehingga kegiatan evaluasi harian pada malam hari menjadi lebih bermakna.",
+    "Kewajiban berhenti belajar satu jam sebelum tidur membuat siswa tidak perlu lagi menyusun target belajar harian.",
+    "Jeda istirahat 30 menit setelah tiga sesi belajar berfungsi memulihkan energi agar siswa tetap produktif pada sesi belajar berikutnya.",
+    "Pengurangan gangguan dari gawai hanya berpengaruh pada waktu istirahat dan tidak memengaruhi kualitas fokus belajar."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Target tetap perlu disusun, dan gangguan gawai memengaruhi fokus belajar."
+  },
+  {
+   "n": 6,
+   "type": "pg",
+   "stimulus": "<img class=\"soal-gambar\" src=\"soal/tka-hard-ind/info1.png\" alt=\"Infografik 1\"><img class=\"soal-gambar\" src=\"soal/tka-hard-ind/info2.png\" alt=\"Infografik 2\"><p><b>Cara Mengelola Waktu Belajar–Istirahat Saat Persiapan Ujian:</b> (1) tentukan target dan jadwal belajar; (2) belajar fokus 50 menit, matikan notifikasi; (3) istirahat singkat 10 menit; (4) setelah 3 sesi, jeda panjang 30 menit; (5) evaluasi dan istirahat malam, tutup belajar 1 jam sebelum tidur. Tips: hindari gangguan gawai, lakukan peregangan ringkas, tidur teratur.</p>",
+   "question": "Manakah tindakan berikut yang sesuai diterapkan dalam kehidupan sehari-hari seorang siswa SMP?",
+   "options": [
+    "Belajar terus-menerus selama beberapa jam tanpa jeda agar materi cepat selesai.",
+    "Membagi waktu belajar menjadi beberapa sesi, disertai istirahat singkat dan jeda lebih panjang setelah beberapa sesi belajar.",
+    "Menggunakan waktu istirahat untuk bermain gim atau membuka media sosial agar tidak merasa bosan.",
+    "Menunda waktu tidur hingga larut malam agar seluruh materi dapat dipelajari dalam satu hari."
+   ],
+   "answer": 1,
+   "explain": "Sesuai pola sesi belajar, istirahat singkat, dan jeda panjang pada infografik."
+  },
+  {
+   "n": 7,
+   "type": "multi",
+   "stimulus": "<p><b>Sekolah Hancur Diterjang Banjir, Anak-Anak Aceh Belajar di Dalam Tenda</b></p><p>Pascabanjir bandang melanda Aceh Tamiang, ratusan anak belajar darurat. Anak-anak Desa Babo terpaksa mengikuti pelajaran di tenda darurat. Tenda pengungsian sebelumnya kini difungsikan sebagai ruang kelas sementara. Kondisi tersebut mencerminkan keterbatasan sarana pendidikan pascabencana besar daerah. Meski demikian, harapan bersekolah tetap terjaga kuat di sana.</p><p>Selama lebih dari satu bulan, siswa tidak belajar di sekolah asal. Jenjang terdampak mencakup PAUD, madrasah ibtidaiyah, hingga tsanawiyah setempat. Bangunan sekolah rusak parah akibat terjangan banjir bandang besar. Kerusakan tersebut membuat fasilitas belajar tidak dapat digunakan kembali. Situasi ini memaksa pembelajaran berlangsung di lingkungan darurat sementara.</p><p>Pembelajaran darurat belum berjalan optimal karena keterbatasan fasilitas umum. Relawan memfokuskan kegiatan pada pemulihan trauma anak-anak terdampak bencana. Pendampingan psikososial dilakukan melalui permainan edukatif dan bercerita bersama. Aktivitas tersebut membantu mengembalikan rasa aman perlahan pada anak. Semangat belajar mulai tumbuh meski kondisi belum pulih sepenuhnya.</p><p>Anak-anak Desa Babo tetap bersekolah dalam keterbatasan berat tersebut. Mereka menunjukkan keteguhan dan disiplin hadir setiap hari belajar. Harapan utama adalah sekolah segera dibangun kembali permanen layak. Pendidikan dianggap jalan menjaga masa depan anak-anak desa Babo. Bencana tidak diharapkan menghentikan cita-cita mereka.</p>",
+   "question": "Bagaimana sikap dan harapan anak-anak Desa Babo berdasarkan teks tersebut?",
+   "options": [
+    "Disiplin hadir setiap hari belajar",
+    "Memutuskan berhenti sekolah sementara",
+    "Berharap sekolah segera dibangun kembali",
+    "Tetap bersekolah meski dalam keterbatasan"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explain": "Paragraf terakhir: tetap bersekolah, disiplin, dan berharap sekolah dibangun kembali."
+  },
+  {
+   "n": 8,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Sekolah Hancur Diterjang Banjir, Anak-Anak Aceh Belajar di Dalam Tenda</b></p><p>Pascabanjir bandang melanda Aceh Tamiang, ratusan anak belajar darurat. Anak-anak Desa Babo terpaksa mengikuti pelajaran di tenda darurat. Tenda pengungsian sebelumnya kini difungsikan sebagai ruang kelas sementara. Kondisi tersebut mencerminkan keterbatasan sarana pendidikan pascabencana besar daerah. Meski demikian, harapan bersekolah tetap terjaga kuat di sana.</p><p>Selama lebih dari satu bulan, siswa tidak belajar di sekolah asal. Jenjang terdampak mencakup PAUD, madrasah ibtidaiyah, hingga tsanawiyah setempat. Bangunan sekolah rusak parah akibat terjangan banjir bandang besar. Kerusakan tersebut membuat fasilitas belajar tidak dapat digunakan kembali. Situasi ini memaksa pembelajaran berlangsung di lingkungan darurat sementara.</p><p>Pembelajaran darurat belum berjalan optimal karena keterbatasan fasilitas umum. Relawan memfokuskan kegiatan pada pemulihan trauma anak-anak terdampak bencana. Pendampingan psikososial dilakukan melalui permainan edukatif dan bercerita bersama. Aktivitas tersebut membantu mengembalikan rasa aman perlahan pada anak. Semangat belajar mulai tumbuh meski kondisi belum pulih sepenuhnya.</p><p>Anak-anak Desa Babo tetap bersekolah dalam keterbatasan berat tersebut. Mereka menunjukkan keteguhan dan disiplin hadir setiap hari belajar. Harapan utama adalah sekolah segera dibangun kembali permanen layak. Pendidikan dianggap jalan menjaga masa depan anak-anak desa Babo. Bencana tidak diharapkan menghentikan cita-cita mereka.</p>",
+   "question": "Pernyataan manakah yang sesuai dengan teks tersebut?",
+   "rows": [
+    {
+     "t": "Pembelajaran darurat berlangsung optimal karena fasilitas umum di lokasi pengungsian sudah lengkap.",
+     "a": 1
+    },
+    {
+     "t": "Semangat belajar anak-anak mulai tumbuh kembali akibat kegiatan permainan edukatif dan bercerita.",
+     "a": 0
+    },
+    {
+     "t": "Relawan melakukan pendampingan psikososial akibat anak-anak mengalami trauma pascabencana.",
+     "a": 0
+    }
+   ],
+   "explain": "Teks menyebut pembelajaran belum optimal karena fasilitas terbatas."
+  },
+  {
+   "n": 9,
+   "type": "multi",
+   "stimulus": "<p><b>Sekolah Hancur Diterjang Banjir, Anak-Anak Aceh Belajar di Dalam Tenda</b></p><p>Pascabanjir bandang melanda Aceh Tamiang, ratusan anak belajar darurat. Anak-anak Desa Babo terpaksa mengikuti pelajaran di tenda darurat. Tenda pengungsian sebelumnya kini difungsikan sebagai ruang kelas sementara. Kondisi tersebut mencerminkan keterbatasan sarana pendidikan pascabencana besar daerah. Meski demikian, harapan bersekolah tetap terjaga kuat di sana.</p><p>Selama lebih dari satu bulan, siswa tidak belajar di sekolah asal. Jenjang terdampak mencakup PAUD, madrasah ibtidaiyah, hingga tsanawiyah setempat. Bangunan sekolah rusak parah akibat terjangan banjir bandang besar. Kerusakan tersebut membuat fasilitas belajar tidak dapat digunakan kembali. Situasi ini memaksa pembelajaran berlangsung di lingkungan darurat sementara.</p><p>Pembelajaran darurat belum berjalan optimal karena keterbatasan fasilitas umum. Relawan memfokuskan kegiatan pada pemulihan trauma anak-anak terdampak bencana. Pendampingan psikososial dilakukan melalui permainan edukatif dan bercerita bersama. Aktivitas tersebut membantu mengembalikan rasa aman perlahan pada anak. Semangat belajar mulai tumbuh meski kondisi belum pulih sepenuhnya.</p><p>Anak-anak Desa Babo tetap bersekolah dalam keterbatasan berat tersebut. Mereka menunjukkan keteguhan dan disiplin hadir setiap hari belajar. Harapan utama adalah sekolah segera dibangun kembali permanen layak. Pendidikan dianggap jalan menjaga masa depan anak-anak desa Babo. Bencana tidak diharapkan menghentikan cita-cita mereka.</p>",
+   "question": "Apa yang terjadi jika daerah tersebut tidak secepatnya pulih dari bencana?",
+   "options": [
+    "Anak-anak akan terus mengikuti pembelajaran di lingkungan darurat seperti tenda pengungsian",
+    "Proses pembelajaran berpotensi tetap berjalan tidak optimal karena keterbatasan fasilitas",
+    "Harapan anak-anak untuk bersekolah secara layak akan semakin tertunda",
+    "Seluruh kegiatan pendidikan akan dihentikan secara permanen"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explain": "Penghentian permanen tidak didukung teks, karena anak-anak tetap bersekolah."
+  },
+  {
+   "n": 10,
+   "type": "multi",
+   "stimulus": "<p><b>Fenomena Fomo yang Terjadi di Kalangan Remaja</b></p><p>Perkembangan teknologi digital sangat memengaruhi kehidupan remaja masa kini. Remaja tumbuh bersama gawai internet dan media sosial aktif. Kondisi tersebut membentuk kebiasaan baru dalam berinteraksi sosial remaja. Perubahan ini terjadi seiring meningkatnya penggunaan teknologi informasi digital. Lingkungan digital kemudian memicu berbagai fenomena psikologis remaja modern.</p><p>Salah satu fenomena dikenal sebagai <i>Fear of Missing Out</i>. FOMO menggambarkan ketakutan individu tertinggal pengalaman atau informasi penting. Perasaan tersebut menimbulkan kecemasan dan ketidaknyamanan secara emosional remaja. Fenomena ini sering dialami remaja dalam kehidupan sehari-hari digital. FOMO berkaitan erat dengan harga diri dan kondisi mental.</p><p>Istilah FOMO mulai dikenal sejak dekade sembilan puluhan global. Konsep ini dijelaskan oleh pakar pemasaran Dan Herman Amerika. Perkembangannya meningkat ketika media sosial berkembang pesat secara global. Psikolog kemudian menggunakan istilah ini menjelaskan perilaku pengguna media. Media sosial menjadi pemicu utama munculnya perasaan FOMO remaja.</p><p>FOMO tidak memiliki penyebab tunggal dalam kehidupan manusia modern. Lingkungan sosial nyata juga dapat memicu perasaan tersebut individu. Dampak FOMO dapat memengaruhi kesehatan mental secara signifikan berkelanjutan. Pengalaman ini menyebabkan kecemasan kelelahan mental dan gangguan konsentrasi. Pengendalian diri membantu remaja mengurangi dampak negatif FOMO digital.</p>",
+   "question": "Teks tersebut mencantumkan kosakata yang menunjukkan suasana psikologis remaja. Pilih jawaban yang benar.",
+   "options": [
+    "kecemasan",
+    "harga diri",
+    "kegiatan olahraga",
+    "gangguan konsentrasi"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "Kecemasan dan gangguan konsentrasi adalah keadaan yang dialami. Harga diri adalah aspek diri, bukan suasana."
+  },
+  {
+   "n": 11,
+   "type": "pg",
+   "stimulus": "<p><b>Fenomena Fomo yang Terjadi di Kalangan Remaja</b></p><p>Perkembangan teknologi digital sangat memengaruhi kehidupan remaja masa kini. Remaja tumbuh bersama gawai internet dan media sosial aktif. Kondisi tersebut membentuk kebiasaan baru dalam berinteraksi sosial remaja. Perubahan ini terjadi seiring meningkatnya penggunaan teknologi informasi digital. Lingkungan digital kemudian memicu berbagai fenomena psikologis remaja modern.</p><p>Salah satu fenomena dikenal sebagai <i>Fear of Missing Out</i>. FOMO menggambarkan ketakutan individu tertinggal pengalaman atau informasi penting. Perasaan tersebut menimbulkan kecemasan dan ketidaknyamanan secara emosional remaja. Fenomena ini sering dialami remaja dalam kehidupan sehari-hari digital. FOMO berkaitan erat dengan harga diri dan kondisi mental.</p><p>Istilah FOMO mulai dikenal sejak dekade sembilan puluhan global. Konsep ini dijelaskan oleh pakar pemasaran Dan Herman Amerika. Perkembangannya meningkat ketika media sosial berkembang pesat secara global. Psikolog kemudian menggunakan istilah ini menjelaskan perilaku pengguna media. Media sosial menjadi pemicu utama munculnya perasaan FOMO remaja.</p><p>FOMO tidak memiliki penyebab tunggal dalam kehidupan manusia modern. Lingkungan sosial nyata juga dapat memicu perasaan tersebut individu. Dampak FOMO dapat memengaruhi kesehatan mental secara signifikan berkelanjutan. Pengalaman ini menyebabkan kecemasan kelelahan mental dan gangguan konsentrasi. Pengendalian diri membantu remaja mengurangi dampak negatif FOMO digital.</p>",
+   "question": "Simpulan utama dari paragraf 2 dan 3 adalah ...",
+   "options": [
+    "FOMO merupakan gangguan mental berat yang bersifat permanen.",
+    "FOMO adalah fenomena baru yang hanya dialami remaja Indonesia.",
+    "FOMO adalah fenomena psikologis akibat pesatnya media sosial.",
+    "FOMO muncul akibat tekanan akademik yang berlebihan."
+   ],
+   "answer": 2,
+   "explain": "Paragraf 2 dan 3 menjelaskan FOMO dan peran media sosial sebagai pemicunya."
+  },
+  {
+   "n": 12,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Fenomena Fomo yang Terjadi di Kalangan Remaja</b></p><p>Perkembangan teknologi digital sangat memengaruhi kehidupan remaja masa kini. Remaja tumbuh bersama gawai internet dan media sosial aktif. Kondisi tersebut membentuk kebiasaan baru dalam berinteraksi sosial remaja. Perubahan ini terjadi seiring meningkatnya penggunaan teknologi informasi digital. Lingkungan digital kemudian memicu berbagai fenomena psikologis remaja modern.</p><p>Salah satu fenomena dikenal sebagai <i>Fear of Missing Out</i>. FOMO menggambarkan ketakutan individu tertinggal pengalaman atau informasi penting. Perasaan tersebut menimbulkan kecemasan dan ketidaknyamanan secara emosional remaja. Fenomena ini sering dialami remaja dalam kehidupan sehari-hari digital. FOMO berkaitan erat dengan harga diri dan kondisi mental.</p><p>Istilah FOMO mulai dikenal sejak dekade sembilan puluhan global. Konsep ini dijelaskan oleh pakar pemasaran Dan Herman Amerika. Perkembangannya meningkat ketika media sosial berkembang pesat secara global. Psikolog kemudian menggunakan istilah ini menjelaskan perilaku pengguna media. Media sosial menjadi pemicu utama munculnya perasaan FOMO remaja.</p><p>FOMO tidak memiliki penyebab tunggal dalam kehidupan manusia modern. Lingkungan sosial nyata juga dapat memicu perasaan tersebut individu. Dampak FOMO dapat memengaruhi kesehatan mental secara signifikan berkelanjutan. Pengalaman ini menyebabkan kecemasan kelelahan mental dan gangguan konsentrasi. Pengendalian diri membantu remaja mengurangi dampak negatif FOMO digital.</p>",
+   "question": "Ada keterkaitan teks tersebut dengan kehidupan sehari-hari. Tentukan Benar atau Salah untuk setiap pernyataan berikut.",
+   "rows": [
+    {
+     "t": "Remaja sering merasa cemas ketika tidak mengetahui aktivitas teman-temannya di media sosial.",
+     "a": 0
+    },
+    {
+     "t": "Fenomena FOMO hanya terjadi pada kalangan ahli pemasaran dan psikolog.",
+     "a": 1
+    },
+    {
+     "t": "Penggunaan media sosial yang berlebihan dapat memengaruhi kondisi mental remaja.",
+     "a": 0
+    }
+   ],
+   "explain": "Ahli pemasaran dan psikolog menjelaskan istilahnya, bukan satu-satunya yang mengalami."
+  },
+  {
+   "n": 13,
+   "type": "multi",
+   "stimulus": "<p><b>Teks 1 · Mengenal Fenomena Remaja Jompo</b></p><p>Anda mungkin masih asing dengan istilah remaja jompo. Istilah ini muncul di media sosial remaja masa kini. Remaja jompo adalah kondisi kesehatan menurun pada usia muda. Gejalanya meliputi lelah, pegal, sakit pinggang, dan pusing. Tubuh terasa lemas serta menurunkan produktivitas sehari-hari.</p><p>Penyebab remaja jompo terutama perilaku remaja sendiri. Kurangnya aktivitas fisik dan posisi duduk salah memperparah kondisi. Konsumsi <i>junk food</i>, rokok, alkohol, dan anemia ikut memengaruhi kesehatan. Gangguan mental juga meningkatkan risiko kejompoan. Dengan memahami penyebab, remaja bisa mencegah masalah ini.</p><p>Salah satu pencegahan efektif adalah menjalankan Germas secara cerdik. Germas meningkatkan aktivitas fisik dan konsumsi makanan sehat. Membersihkan lingkungan serta cek kesehatan secara rutin juga penting. Pola hidup ini menurunkan risiko penyakit dan meningkatkan produktivitas. WHO menyatakan sehat mencakup fisik, mental, sosial, dan spiritual.</p><p>Remaja bisa membudayakan Germas setiap hari dengan konsisten. Kurangi rebahan, konsumsi buah, sayur, dan rutin periksa kesehatan. Hindari rokok, alkohol, serta makanan manis berlebihan. Akses informasi kesehatan melalui situs resmi WHO dan Kemenkes. Stop mager dan cegah remaja jompo mulai dari diri sendiri sekarang.</p><p><b>Teks 2 · 5 Gaya Hidup Sehat untuk Atasi Gejala ‘Remaja Jompo’</b></p><p>Istilah remaja jompo merujuk pada anak muda yang cepat lelah, nyeri pinggang, dan pegal setelah beraktivitas. Kondisi ini sering dianggap wajar, tetapi berisiko berkembang menjadi penyakit tidak menular (PTM) seperti diabetes, asam urat, dan kolesterol. Data Kemenkes menunjukkan gaya hidup tidak sehat—kurang konsumsi sayur dan buah, jarang olahraga, dan merokok—menjadi penyebab utama meningkatnya PTM pada remaja.</p><p>Tokopedia menyarankan beberapa langkah hidup sehat untuk mencegah gejala ini. Tidur cukup dengan bantuan aromaterapi, seperti lavender atau chamomile, dapat memulihkan energi. Minyak telon dan roll-on membantu menghangatkan tubuh dan meredakan stres ringan. Perbaikan postur, misalnya menggunakan lumbar back support, serta olahraga rutin minimal 150 menit per minggu menjaga kebugaran.</p><p>Asupan gizi seimbang, termasuk protein, karbohidrat, lemak, vitamin, mineral, sayur, buah, dan biji-bijian berserat tinggi, mendukung kesehatan dan imun tubuh. Dengan tidur cukup, olahraga, postur baik, dan nutrisi seimbang, gejala remaja jompo dapat diminimalkan, membentuk generasi muda lebih produktif dan bugar.</p>",
+   "question": "Istilah <i>remaja jompo</i> mengacu kepada ...",
+   "options": [
+    "Kondisi kesehatan menurun pada usia muda",
+    "Fenomena yang disebabkan oleh gaya hidup tidak sehat",
+    "Anak muda yang sudah terkena penyakit tidak menular (PTM)",
+    "Remaja yang mengalami kelelahan, pegal, dan sakit pinggang"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explain": "Remaja jompo berisiko terkena PTM, belum berarti sudah terkena."
+  },
+  {
+   "n": 14,
+   "type": "pg",
+   "stimulus": "<p><b>Teks 1 · Mengenal Fenomena Remaja Jompo</b></p><p>Anda mungkin masih asing dengan istilah remaja jompo. Istilah ini muncul di media sosial remaja masa kini. Remaja jompo adalah kondisi kesehatan menurun pada usia muda. Gejalanya meliputi lelah, pegal, sakit pinggang, dan pusing. Tubuh terasa lemas serta menurunkan produktivitas sehari-hari.</p><p>Penyebab remaja jompo terutama perilaku remaja sendiri. Kurangnya aktivitas fisik dan posisi duduk salah memperparah kondisi. Konsumsi <i>junk food</i>, rokok, alkohol, dan anemia ikut memengaruhi kesehatan. Gangguan mental juga meningkatkan risiko kejompoan. Dengan memahami penyebab, remaja bisa mencegah masalah ini.</p><p>Salah satu pencegahan efektif adalah menjalankan Germas secara cerdik. Germas meningkatkan aktivitas fisik dan konsumsi makanan sehat. Membersihkan lingkungan serta cek kesehatan secara rutin juga penting. Pola hidup ini menurunkan risiko penyakit dan meningkatkan produktivitas. WHO menyatakan sehat mencakup fisik, mental, sosial, dan spiritual.</p><p>Remaja bisa membudayakan Germas setiap hari dengan konsisten. Kurangi rebahan, konsumsi buah, sayur, dan rutin periksa kesehatan. Hindari rokok, alkohol, serta makanan manis berlebihan. Akses informasi kesehatan melalui situs resmi WHO dan Kemenkes. Stop mager dan cegah remaja jompo mulai dari diri sendiri sekarang.</p><p><b>Teks 2 · 5 Gaya Hidup Sehat untuk Atasi Gejala ‘Remaja Jompo’</b></p><p>Istilah remaja jompo merujuk pada anak muda yang cepat lelah, nyeri pinggang, dan pegal setelah beraktivitas. Kondisi ini sering dianggap wajar, tetapi berisiko berkembang menjadi penyakit tidak menular (PTM) seperti diabetes, asam urat, dan kolesterol. Data Kemenkes menunjukkan gaya hidup tidak sehat—kurang konsumsi sayur dan buah, jarang olahraga, dan merokok—menjadi penyebab utama meningkatnya PTM pada remaja.</p><p>Tokopedia menyarankan beberapa langkah hidup sehat untuk mencegah gejala ini. Tidur cukup dengan bantuan aromaterapi, seperti lavender atau chamomile, dapat memulihkan energi. Minyak telon dan roll-on membantu menghangatkan tubuh dan meredakan stres ringan. Perbaikan postur, misalnya menggunakan lumbar back support, serta olahraga rutin minimal 150 menit per minggu menjaga kebugaran.</p><p>Asupan gizi seimbang, termasuk protein, karbohidrat, lemak, vitamin, mineral, sayur, buah, dan biji-bijian berserat tinggi, mendukung kesehatan dan imun tubuh. Dengan tidur cukup, olahraga, postur baik, dan nutrisi seimbang, gejala remaja jompo dapat diminimalkan, membentuk generasi muda lebih produktif dan bugar.</p>",
+   "question": "Pernyataan yang logis mengenai hubungan nutrisi dan gejala remaja jompo adalah ...",
+   "options": [
+    "Mengonsumsi <i>junk food</i> rutin meningkatkan energi dan mencegah gejala remaja jompo.",
+    "Kekurangan sayur, buah, dan serat dapat menyebabkan sembelit dan tubuh lemas.",
+    "Asupan gizi seimbang tidak ada hubungannya dengan kondisi fisik remaja.",
+    "Minum air putih dan tidur cukup memperparah gejala remaja jompo."
+   ],
+   "answer": 1,
+   "explain": "Pilihan lain bertentangan dengan kedua teks."
+  },
+  {
+   "n": 15,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Teks 1 · Mengenal Fenomena Remaja Jompo</b></p><p>Anda mungkin masih asing dengan istilah remaja jompo. Istilah ini muncul di media sosial remaja masa kini. Remaja jompo adalah kondisi kesehatan menurun pada usia muda. Gejalanya meliputi lelah, pegal, sakit pinggang, dan pusing. Tubuh terasa lemas serta menurunkan produktivitas sehari-hari.</p><p>Penyebab remaja jompo terutama perilaku remaja sendiri. Kurangnya aktivitas fisik dan posisi duduk salah memperparah kondisi. Konsumsi <i>junk food</i>, rokok, alkohol, dan anemia ikut memengaruhi kesehatan. Gangguan mental juga meningkatkan risiko kejompoan. Dengan memahami penyebab, remaja bisa mencegah masalah ini.</p><p>Salah satu pencegahan efektif adalah menjalankan Germas secara cerdik. Germas meningkatkan aktivitas fisik dan konsumsi makanan sehat. Membersihkan lingkungan serta cek kesehatan secara rutin juga penting. Pola hidup ini menurunkan risiko penyakit dan meningkatkan produktivitas. WHO menyatakan sehat mencakup fisik, mental, sosial, dan spiritual.</p><p>Remaja bisa membudayakan Germas setiap hari dengan konsisten. Kurangi rebahan, konsumsi buah, sayur, dan rutin periksa kesehatan. Hindari rokok, alkohol, serta makanan manis berlebihan. Akses informasi kesehatan melalui situs resmi WHO dan Kemenkes. Stop mager dan cegah remaja jompo mulai dari diri sendiri sekarang.</p><p><b>Teks 2 · 5 Gaya Hidup Sehat untuk Atasi Gejala ‘Remaja Jompo’</b></p><p>Istilah remaja jompo merujuk pada anak muda yang cepat lelah, nyeri pinggang, dan pegal setelah beraktivitas. Kondisi ini sering dianggap wajar, tetapi berisiko berkembang menjadi penyakit tidak menular (PTM) seperti diabetes, asam urat, dan kolesterol. Data Kemenkes menunjukkan gaya hidup tidak sehat—kurang konsumsi sayur dan buah, jarang olahraga, dan merokok—menjadi penyebab utama meningkatnya PTM pada remaja.</p><p>Tokopedia menyarankan beberapa langkah hidup sehat untuk mencegah gejala ini. Tidur cukup dengan bantuan aromaterapi, seperti lavender atau chamomile, dapat memulihkan energi. Minyak telon dan roll-on membantu menghangatkan tubuh dan meredakan stres ringan. Perbaikan postur, misalnya menggunakan lumbar back support, serta olahraga rutin minimal 150 menit per minggu menjaga kebugaran.</p><p>Asupan gizi seimbang, termasuk protein, karbohidrat, lemak, vitamin, mineral, sayur, buah, dan biji-bijian berserat tinggi, mendukung kesehatan dan imun tubuh. Dengan tidur cukup, olahraga, postur baik, dan nutrisi seimbang, gejala remaja jompo dapat diminimalkan, membentuk generasi muda lebih produktif dan bugar.</p>",
+   "question": "Kedua teks tersebut memiliki persamaan. Tentukan Benar atau Salah untuk setiap pernyataan berikut.",
+   "rows": [
+    {
+     "t": "Gangguan mental tidak memiliki pengaruh terhadap munculnya gejala remaja jompo.",
+     "a": 1
+    },
+    {
+     "t": "Faktor utama munculnya remaja jompo adalah pola hidup tidak sehat, seperti kurang olahraga dan konsumsi <i>junk food</i>.",
+     "a": 0
+    },
+    {
+     "t": "Pola hidup sehat, seperti olahraga rutin, tidur cukup, dan konsumsi makanan sehat, dapat mencegah gejala remaja jompo.",
+     "a": 0
+    }
+   ],
+   "explain": "Teks 1 menyebut gangguan mental meningkatkan risiko."
+  },
+  {
+   "n": 16,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Ulasan Buku Nonfiksi</b></p><p>Judul: <i>Mengapa Langit Itu Biru?</i><br>Penulis: Ayu Lestari<br>Penerbit: Pelangi Ilmu<br>Tahun Terbit: 2024</p><p>Buku <i>Mengapa Langit Itu Biru?</i> adalah buku nonfiksi yang menjelaskan tentang fenomena alam secara sederhana. Buku ini membahas pertanyaan-pertanyaan ilmiah yang sering muncul di kehidupan sehari-hari, seperti “Mengapa langit berwarna biru?”, “Bagaimana pelangi terbentuk?”, dan “Kenapa musim berganti?”. Penulis menggunakan bahasa yang mudah dimengerti oleh siswa, serta dilengkapi gambar dan contoh nyata.</p><p>Buku ini terbagi menjadi beberapa bab yang pendek dan fokus pada satu pertanyaan utama di setiap babnya. Setiap penjelasan disertai ilustrasi menarik sehingga siswa tidak mudah bosan. Di akhir setiap bab ada bagian “Tahukah Kamu?” yang memberikan fakta tambahan yang unik dan mengejutkan.</p><p>Bahasanya sederhana sehingga mudah dipahami siswa kelas 7. Selain itu, ilustrasi dan gambar menarik yang membantu mengerti konsep ilmiah. Contoh dari kehidupan sehari-hari sehingga pengetahuan terlihat relevan.</p><p>Beberapa penjelasan masih terasa singkat, sehingga siswa perlu membaca lebih perlahan. Topik hanya fokus pada sejumlah fenomena dasar, belum mencakup ilmu sains yang lebih luas.</p><p>Buku ini sangat membantu siswa memahami sains dengan cara yang menyenangkan. Tulisan yang bersahabat membuat siswa penasaran untuk terus membaca dan bertanya. Buku ini cocok digunakan untuk tugas sekolah maupun untuk menambah wawasan pribadi.</p><p>Secara keseluruhan, Mengapa Langit Itu Biru? adalah buku nonfiksi yang informatif, menyenangkan, dan cocok untuk siswa kelas 7. Buku ini tidak hanya menjawab pertanyaan-pertanyaan ilmiah, tetapi juga mengajak siswa berpikir kritis tentang dunia di sekitar mereka.</p>",
+   "question": "Tentukan Benar atau Salah berdasarkan informasi yang tersurat dalam teks.",
+   "rows": [
+    {
+     "t": "Buku <i>Mengapa Langit Itu Biru?</i> ditujukan untuk siswa kelas IX dan membahas berbagai cabang ilmu sains secara luas.",
+     "a": 1
+    },
+    {
+     "t": "Setiap bab dalam buku berfokus pada satu pertanyaan utama dan dilengkapi ilustrasi yang membantu pemahaman siswa.",
+     "a": 0
+    },
+    {
+     "t": "Di akhir setiap bab terdapat bagian “Tahukah Kamu?” yang memuat fakta tambahan yang unik dan menarik.",
+     "a": 0
+    }
+   ],
+   "explain": "Buku ini untuk kelas 7 dan hanya membahas fenomena dasar."
+  },
+  {
+   "n": 17,
+   "type": "multi",
+   "stimulus": "<p><b>Ulasan Buku Nonfiksi</b></p><p>Judul: <i>Mengapa Langit Itu Biru?</i><br>Penulis: Ayu Lestari<br>Penerbit: Pelangi Ilmu<br>Tahun Terbit: 2024</p><p>Buku <i>Mengapa Langit Itu Biru?</i> adalah buku nonfiksi yang menjelaskan tentang fenomena alam secara sederhana. Buku ini membahas pertanyaan-pertanyaan ilmiah yang sering muncul di kehidupan sehari-hari, seperti “Mengapa langit berwarna biru?”, “Bagaimana pelangi terbentuk?”, dan “Kenapa musim berganti?”. Penulis menggunakan bahasa yang mudah dimengerti oleh siswa, serta dilengkapi gambar dan contoh nyata.</p><p>Buku ini terbagi menjadi beberapa bab yang pendek dan fokus pada satu pertanyaan utama di setiap babnya. Setiap penjelasan disertai ilustrasi menarik sehingga siswa tidak mudah bosan. Di akhir setiap bab ada bagian “Tahukah Kamu?” yang memberikan fakta tambahan yang unik dan mengejutkan.</p><p>Bahasanya sederhana sehingga mudah dipahami siswa kelas 7. Selain itu, ilustrasi dan gambar menarik yang membantu mengerti konsep ilmiah. Contoh dari kehidupan sehari-hari sehingga pengetahuan terlihat relevan.</p><p>Beberapa penjelasan masih terasa singkat, sehingga siswa perlu membaca lebih perlahan. Topik hanya fokus pada sejumlah fenomena dasar, belum mencakup ilmu sains yang lebih luas.</p><p>Buku ini sangat membantu siswa memahami sains dengan cara yang menyenangkan. Tulisan yang bersahabat membuat siswa penasaran untuk terus membaca dan bertanya. Buku ini cocok digunakan untuk tugas sekolah maupun untuk menambah wawasan pribadi.</p><p>Secara keseluruhan, Mengapa Langit Itu Biru? adalah buku nonfiksi yang informatif, menyenangkan, dan cocok untuk siswa kelas 7. Buku ini tidak hanya menjawab pertanyaan-pertanyaan ilmiah, tetapi juga mengajak siswa berpikir kritis tentang dunia di sekitar mereka.</p>",
+   "question": "Tentukan pernyataan yang menunjukkan hubungan sebab–akibat yang tepat.",
+   "options": [
+    "Bahasanya sederhana sehingga siswa kelas 7 lebih mudah memahami penjelasan ilmiah dalam buku.",
+    "Topik buku membahas fenomena sains yang sangat luas sehingga siswa dapat mempelajari seluruh cabang ilmu pengetahuan.",
+    "Ilustrasi dan gambar menarik sehingga siswa tidak mudah bosan saat membaca setiap bab.",
+    "Penjelasan pada setiap bab terlalu panjang sehingga siswa harus membaca secara cepat agar selesai."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Topiknya hanya fenomena dasar dan penjelasannya justru singkat."
+  },
+  {
+   "n": 18,
+   "type": "pg",
+   "stimulus": "<p><b>Ulasan Buku Nonfiksi</b></p><p>Judul: <i>Mengapa Langit Itu Biru?</i><br>Penulis: Ayu Lestari<br>Penerbit: Pelangi Ilmu<br>Tahun Terbit: 2024</p><p>Buku <i>Mengapa Langit Itu Biru?</i> adalah buku nonfiksi yang menjelaskan tentang fenomena alam secara sederhana. Buku ini membahas pertanyaan-pertanyaan ilmiah yang sering muncul di kehidupan sehari-hari, seperti “Mengapa langit berwarna biru?”, “Bagaimana pelangi terbentuk?”, dan “Kenapa musim berganti?”. Penulis menggunakan bahasa yang mudah dimengerti oleh siswa, serta dilengkapi gambar dan contoh nyata.</p><p>Buku ini terbagi menjadi beberapa bab yang pendek dan fokus pada satu pertanyaan utama di setiap babnya. Setiap penjelasan disertai ilustrasi menarik sehingga siswa tidak mudah bosan. Di akhir setiap bab ada bagian “Tahukah Kamu?” yang memberikan fakta tambahan yang unik dan mengejutkan.</p><p>Bahasanya sederhana sehingga mudah dipahami siswa kelas 7. Selain itu, ilustrasi dan gambar menarik yang membantu mengerti konsep ilmiah. Contoh dari kehidupan sehari-hari sehingga pengetahuan terlihat relevan.</p><p>Beberapa penjelasan masih terasa singkat, sehingga siswa perlu membaca lebih perlahan. Topik hanya fokus pada sejumlah fenomena dasar, belum mencakup ilmu sains yang lebih luas.</p><p>Buku ini sangat membantu siswa memahami sains dengan cara yang menyenangkan. Tulisan yang bersahabat membuat siswa penasaran untuk terus membaca dan bertanya. Buku ini cocok digunakan untuk tugas sekolah maupun untuk menambah wawasan pribadi.</p><p>Secara keseluruhan, Mengapa Langit Itu Biru? adalah buku nonfiksi yang informatif, menyenangkan, dan cocok untuk siswa kelas 7. Buku ini tidak hanya menjawab pertanyaan-pertanyaan ilmiah, tetapi juga mengajak siswa berpikir kritis tentang dunia di sekitar mereka.</p>",
+   "question": "Manakah pernyataan yang menunjukkan bahwa unsur-unsur ulasan buku sudah disajikan secara lengkap?",
+   "options": [
+    "Teks memuat identitas buku, ringkasan isi, kelebihan, kekurangan, tujuan pembaca, serta simpulan penilaian akhir.",
+    "Teks hanya menampilkan identitas buku dan kelebihan buku tanpa memberikan penilaian keseluruhan.",
+    "Teks berfokus pada ringkasan isi buku tanpa membahas kelebihan atau kekurangannya.",
+    "Teks hanya menyoroti pandangan pribadi penulis ulasan tanpa memberikan informasi tentang isi buku."
+   ],
+   "answer": 0,
+   "explain": "Semua unsur itu ada di dalam ulasan."
+  },
+  {
+   "n": 19,
+   "type": "pg",
+   "stimulus": "<p><b>Pentingnya Membaca Buku Untuk Mencerdasakan Bangsa di Era Digital Saat Ini</b></p><p>Membaca buku adalah cara mengenal dunia. Buku membuka pikiran dan memperluas wawasan. Setiap kata dapat membangkitkan imajinasi kita. Dengan membaca, kita belajar berpikir kritis. Buku menjadi teman belajar yang tak tergantikan.</p><p>Namun, minat membaca anak-anak Indonesia rendah. Gadget dan internet sering lebih menarik perhatian. Lingkungan keluarga juga sangat memengaruhi kebiasaan membaca. Anak-anak tanpa dukungan akan jarang membuka buku. Kebiasaan membaca pun sulit terbentuk dengan mudah.</p><p>Faktor teknologi membuat anak lebih instan. Mereka lebih suka membaca ringkasan online. Padahal, buku memberikan informasi yang lebih lengkap. Internet tidak bisa menggantikan kedalaman buku. Buku tetap penting untuk belajar secara menyeluruh.</p><p>Membaca buku memberikan banyak manfaat penting. Aktivitas ini meningkatkan kreativitas dan daya pikir. Kosa kata juga berkembang melalui membaca rutin. Ruang baca nyaman dan perpustakaan mendukung anak. Dengan kebiasaan ini, literasi dan wawasan akan meningkat.</p>",
+   "question": "Bagan yang tepat untuk menggambarkan bagian-bagian teks tersebut adalah ...",
+   "options": [
+    "Membaca buku → Masalah minat membaca rendah → Dampak minat membaca rendah → Solusi dan upaya",
+    "Membaca buku → Dampak minat membaca rendah → Masalah minat membaca rendah → Solusi dan upaya",
+    "Masalah minat membaca rendah → Dampak minat membaca rendah → Solusi dan upaya → Membaca buku",
+    "Dampak minat membaca rendah → Masalah minat membaca rendah → Solusi dan upaya → Membaca buku"
+   ],
+   "answer": 0,
+   "explain": "Teks dibuka dengan membaca buku, lalu masalah, dampak, dan upaya."
+  },
+  {
+   "n": 20,
+   "type": "pg",
+   "stimulus": "<p><b>Pentingnya Membaca Buku Untuk Mencerdasakan Bangsa di Era Digital Saat Ini</b></p><p>Membaca buku adalah cara mengenal dunia. Buku membuka pikiran dan memperluas wawasan. Setiap kata dapat membangkitkan imajinasi kita. Dengan membaca, kita belajar berpikir kritis. Buku menjadi teman belajar yang tak tergantikan.</p><p>Namun, minat membaca anak-anak Indonesia rendah. Gadget dan internet sering lebih menarik perhatian. Lingkungan keluarga juga sangat memengaruhi kebiasaan membaca. Anak-anak tanpa dukungan akan jarang membuka buku. Kebiasaan membaca pun sulit terbentuk dengan mudah.</p><p>Faktor teknologi membuat anak lebih instan. Mereka lebih suka membaca ringkasan online. Padahal, buku memberikan informasi yang lebih lengkap. Internet tidak bisa menggantikan kedalaman buku. Buku tetap penting untuk belajar secara menyeluruh.</p><p>Membaca buku memberikan banyak manfaat penting. Aktivitas ini meningkatkan kreativitas dan daya pikir. Kosa kata juga berkembang melalui membaca rutin. Ruang baca nyaman dan perpustakaan mendukung anak. Dengan kebiasaan ini, literasi dan wawasan akan meningkat.</p>",
+   "question": "Simpulan yang tepat untuk paragraf 1 dan 2 adalah ...",
+   "options": [
+    "Internet dapat sepenuhnya menggantikan buku.",
+    "Membaca buku penting, tapi anak jarang membaca.",
+    "Gadget lebih penting daripada buku untuk pendidikan anak.",
+    "Perpustakaan tidak berpengaruh terhadap kebiasaan membaca."
+   ],
+   "answer": 1,
+   "explain": "Paragraf 1 tentang pentingnya membaca, paragraf 2 tentang minat yang rendah."
+  },
+  {
+   "n": 21,
+   "type": "multi",
+   "stimulus": "<p><b>Pentingnya Membaca Buku Untuk Mencerdasakan Bangsa di Era Digital Saat Ini</b></p><p>Membaca buku adalah cara mengenal dunia. Buku membuka pikiran dan memperluas wawasan. Setiap kata dapat membangkitkan imajinasi kita. Dengan membaca, kita belajar berpikir kritis. Buku menjadi teman belajar yang tak tergantikan.</p><p>Namun, minat membaca anak-anak Indonesia rendah. Gadget dan internet sering lebih menarik perhatian. Lingkungan keluarga juga sangat memengaruhi kebiasaan membaca. Anak-anak tanpa dukungan akan jarang membuka buku. Kebiasaan membaca pun sulit terbentuk dengan mudah.</p><p>Faktor teknologi membuat anak lebih instan. Mereka lebih suka membaca ringkasan online. Padahal, buku memberikan informasi yang lebih lengkap. Internet tidak bisa menggantikan kedalaman buku. Buku tetap penting untuk belajar secara menyeluruh.</p><p>Membaca buku memberikan banyak manfaat penting. Aktivitas ini meningkatkan kreativitas dan daya pikir. Kosa kata juga berkembang melalui membaca rutin. Ruang baca nyaman dan perpustakaan mendukung anak. Dengan kebiasaan ini, literasi dan wawasan akan meningkat.</p>",
+   "question": "Jika minat membaca anak-anak tetap rendah, kemungkinan yang akan terjadi adalah ...",
+   "options": [
+    "Anak hanya membaca ringkasan daring",
+    "Anak kurang mampu berpikir kritis",
+    "Wawasan dan literasi anak terbatas",
+    "Kosakata anak tidak berkembang"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explain": "Ketiganya kebalikan dari manfaat membaca. Membaca ringkasan daring disebut sebagai kebiasaan, bukan akibat."
+  },
+  {
+   "n": 22,
+   "type": "pg",
+   "stimulus": "<p><b>Jelmaan Puisi</b><br>Karya Renggi Putrima</p><p>Sedihku menjadi puisi<br>kata per kata menyayat hati<br>bagi yang peduli<br>biasanya singgah, lalu pergi</p><p>Dosa dan doa tidak bercampur<br>aku menatap gulma kental berlafaz syair sajak,<br>sejak dalam rahim ibu tampak bahagia sempurna.</p><p>Aku, kamu, puisi<br>menjelma penyelamat<br>di jalan menemukan Tuhan<br>sebab ada ruh yang tak kelam<br>serta Tuhan yang tidak pernah kejam.</p>",
+   "question": "Kalimat <i>Di jalan menemukan Tuhan / sebab ada ruh yang tak kelam</i> menunjukkan latar waktu:",
+   "options": [
+    "Masa depan ketika penyair sudah damai",
+    "Masa kini perjalanan spiritual penyair",
+    "Masa lalu saat penyair masih kecil",
+    "Waktu yang tidak pasti"
+   ],
+   "answer": 1,
+   "explain": "Larik tersebut menggambarkan perjalanan spiritual yang sedang dijalani."
+  },
+  {
+   "n": 23,
+   "type": "multi",
+   "stimulus": "<p><b>Jelmaan Puisi</b><br>Karya Renggi Putrima</p><p>Sedihku menjadi puisi<br>kata per kata menyayat hati<br>bagi yang peduli<br>biasanya singgah, lalu pergi</p><p>Dosa dan doa tidak bercampur<br>aku menatap gulma kental berlafaz syair sajak,<br>sejak dalam rahim ibu tampak bahagia sempurna.</p><p>Aku, kamu, puisi<br>menjelma penyelamat<br>di jalan menemukan Tuhan<br>sebab ada ruh yang tak kelam<br>serta Tuhan yang tidak pernah kejam.</p>",
+   "question": "Kalimat dalam puisi yang menggambarkan citraan penglihatan adalah ...",
+   "options": [
+    "sedihku menjadi puisi",
+    "kata per kata menyayat hati",
+    "aku menatap gulma kental berlafaz syair sajak",
+    "sejak dalam rahim ibu tampak bahagia sempurna"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "Kata “menatap” dan “tampak” berkaitan dengan penglihatan."
+  },
+  {
+   "n": 24,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Jelmaan Puisi</b><br>Karya Renggi Putrima</p><p>Sedihku menjadi puisi<br>kata per kata menyayat hati<br>bagi yang peduli<br>biasanya singgah, lalu pergi</p><p>Dosa dan doa tidak bercampur<br>aku menatap gulma kental berlafaz syair sajak,<br>sejak dalam rahim ibu tampak bahagia sempurna.</p><p>Aku, kamu, puisi<br>menjelma penyelamat<br>di jalan menemukan Tuhan<br>sebab ada ruh yang tak kelam<br>serta Tuhan yang tidak pernah kejam.</p>",
+   "question": "Suasana hati dalam puisi terdapat pada pernyataan berikut. Tentukan Benar atau Salah untuk setiap pernyataan berikut.",
+   "rows": [
+    {
+     "t": "Suasana puisi pada bait pertama terasa sedih dan menyayat hati.",
+     "a": 0
+    },
+    {
+     "t": "Suasana puisi berganti dari kesedihan menuju pengharapan dan ketenangan.",
+     "a": 0
+    },
+    {
+     "t": "Secara keseluruhan, puisi ini menimbulkan suasana gelap dan penuh ketakutan.",
+     "a": 1
+    }
+   ],
+   "explain": "Puisi bergerak dari sedih menuju harapan."
+  },
+  {
+   "n": 25,
+   "type": "pg",
+   "stimulus": "<p><b>Hujan di Atap Seng · Cerpen Eric Budi Santosa</b></p><p>Hujan turun sejak magrib, mengetuk atap seng rumah kecil di ujung gang itu. Suaranya nyaring, seperti ribuan jari mengetuk kaleng, membuat malam terasa lebih panjang dan dingin. Di dalam rumah berdinding tripleks, keluarga kecil itu duduk saling merapat, seolah menukar kehangatan melalui napas masing-masing.</p><p>Di lantai, genangan kecil mulai merambat. Embun air menetes dari lubang-lubang kecil di atap seng yang mulai berkarat. Siti, perempuan berusia tiga puluh lima tahun, bergegas meletakkan ember bekas cat di bawah salah satu tetesan. Bunyi ”tik... tik...” memenuhi ruang sempit itu.</p><p>”Bunyi musik hujan,” bisik Rara, anak perempuan lima tahun, yang memeluk boneka kain berwarna pudar.</p><p>Siti tersenyum payah. ”Iya, musik hujan.”</p><p>Rara menggigil. Udara malam merayap masuk lewat celah-celah dinding. Angin membawa rasa asin dan dingin, bercampur bau tanah basah. Sementara Siti menambahkan kain di bawah pintu agar air tak masuk lebih jauh, suaminya, Wawan, baru pulang lembur dari pabrik garmen. Bajunya menempel di badan, bercampur keringat dan bau mesin jahit.</p><p>”Maaf lama, hujannya deras banget,” ujar Wawan, mengelap rambutnya yang basah.</p><p>Siti hanya mengangguk. Ia sibuk menahan air agar tak mengalir ke tempat tidur tipis di pojok ruang. Ember memenuhi ruangan, menampung tetesan dari berbagai sudut. Rumah itu ibarat kapal kecil yang sedang berjuang menantang badai.</p><p>Rara mengangkat wajah, matanya setengah terpejam. ”Ayah, Rara kedinginan....”</p><p>Wawan duduk di sampingnya, mengangkat tubuh kecil itu ke pangkuan. Ia merogoh jaket lusuh, menyampirkannya di punggung Rara. Wawan memejam sejenak, merasakan tubuh putrinya yang menggigil, seolah sedang menyimpan kesejukan dari luar.</p><p>”Maafin Ayah belum bisa ganti atapnya,” ucapnya pada Siti, pelan.</p><p>Siti tersenyum samar. ”Nggak apa, nanti kita cicil. Yang penting kita bareng.”</p><p>Hujan di luar semakin liar. Gemuruhnya mengguncang seng seperti genderang perang, seolah alam sedang menguji daya tahan mereka. Siti teringat cerita orang-orang di pabrik bahwa hujan bisa jadi berkah, tapi baginya, hujan malam ini seperti ujian baru dalam tumpukan ujian yang sudah tak terhitung.</p>",
+   "question": "Bagan alur yang paling tepat untuk menggambarkan urutan peristiwa adalah ...",
+   "options": [
+    "Malam hujan deras → Wawan pulang lembur → Rara tertidur pulas → Rumah kembali hangat",
+    "Atap rumah bocor → Siti dan Rara bermain hujan → Wawan datang → Suasana menjadi ceria",
+    "Hujan deras membasahi → Atap rumah bocor → Berupaya menahan air → Rara kedinginan",
+    "Rara sakit kehujanan → Wawan membawa Rara → Siti bersih-bersih rumah → Hujan berhenti"
+   ],
+   "answer": 2,
+   "explain": "Hujan turun, atap bocor, air ditahan, lalu Rara kedinginan."
+  },
+  {
+   "n": 26,
+   "type": "multi",
+   "stimulus": "<p><b>Hujan di Atap Seng · Cerpen Eric Budi Santosa</b></p><p>Hujan turun sejak magrib, mengetuk atap seng rumah kecil di ujung gang itu. Suaranya nyaring, seperti ribuan jari mengetuk kaleng, membuat malam terasa lebih panjang dan dingin. Di dalam rumah berdinding tripleks, keluarga kecil itu duduk saling merapat, seolah menukar kehangatan melalui napas masing-masing.</p><p>Di lantai, genangan kecil mulai merambat. Embun air menetes dari lubang-lubang kecil di atap seng yang mulai berkarat. Siti, perempuan berusia tiga puluh lima tahun, bergegas meletakkan ember bekas cat di bawah salah satu tetesan. Bunyi ”tik... tik...” memenuhi ruang sempit itu.</p><p>”Bunyi musik hujan,” bisik Rara, anak perempuan lima tahun, yang memeluk boneka kain berwarna pudar.</p><p>Siti tersenyum payah. ”Iya, musik hujan.”</p><p>Rara menggigil. Udara malam merayap masuk lewat celah-celah dinding. Angin membawa rasa asin dan dingin, bercampur bau tanah basah. Sementara Siti menambahkan kain di bawah pintu agar air tak masuk lebih jauh, suaminya, Wawan, baru pulang lembur dari pabrik garmen. Bajunya menempel di badan, bercampur keringat dan bau mesin jahit.</p><p>”Maaf lama, hujannya deras banget,” ujar Wawan, mengelap rambutnya yang basah.</p><p>Siti hanya mengangguk. Ia sibuk menahan air agar tak mengalir ke tempat tidur tipis di pojok ruang. Ember memenuhi ruangan, menampung tetesan dari berbagai sudut. Rumah itu ibarat kapal kecil yang sedang berjuang menantang badai.</p><p>Rara mengangkat wajah, matanya setengah terpejam. ”Ayah, Rara kedinginan....”</p><p>Wawan duduk di sampingnya, mengangkat tubuh kecil itu ke pangkuan. Ia merogoh jaket lusuh, menyampirkannya di punggung Rara. Wawan memejam sejenak, merasakan tubuh putrinya yang menggigil, seolah sedang menyimpan kesejukan dari luar.</p><p>”Maafin Ayah belum bisa ganti atapnya,” ucapnya pada Siti, pelan.</p><p>Siti tersenyum samar. ”Nggak apa, nanti kita cicil. Yang penting kita bareng.”</p><p>Hujan di luar semakin liar. Gemuruhnya mengguncang seng seperti genderang perang, seolah alam sedang menguji daya tahan mereka. Siti teringat cerita orang-orang di pabrik bahwa hujan bisa jadi berkah, tapi baginya, hujan malam ini seperti ujian baru dalam tumpukan ujian yang sudah tak terhitung.</p>",
+   "question": "Berdasarkan kutipan cerpen tersebut, peristiwa apa yang mungkin terjadi?",
+   "options": [
+    "Wawan berusaha memperbaiki atap rumah secara bertahap agar keluarganya tidak lagi kedinginan saat hujan turun.",
+    "Rara keluar rumah untuk bermain air hujan karena merasa penasaran dengan suara hujan di luar.",
+    "Siti dan Wawan mulai menyusun rencana keuangan sederhana agar dapat mencicil perbaikan rumah sedikit demi sedikit.",
+    "Keluarga memutuskan meninggalkan rumah dan mencari tempat tinggal baru pada malam itu juga."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Siti mengatakan atapnya akan dicicil bersama."
+  },
+  {
+   "n": 27,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Hujan di Atap Seng · Cerpen Eric Budi Santosa</b></p><p>Hujan turun sejak magrib, mengetuk atap seng rumah kecil di ujung gang itu. Suaranya nyaring, seperti ribuan jari mengetuk kaleng, membuat malam terasa lebih panjang dan dingin. Di dalam rumah berdinding tripleks, keluarga kecil itu duduk saling merapat, seolah menukar kehangatan melalui napas masing-masing.</p><p>Di lantai, genangan kecil mulai merambat. Embun air menetes dari lubang-lubang kecil di atap seng yang mulai berkarat. Siti, perempuan berusia tiga puluh lima tahun, bergegas meletakkan ember bekas cat di bawah salah satu tetesan. Bunyi ”tik... tik...” memenuhi ruang sempit itu.</p><p>”Bunyi musik hujan,” bisik Rara, anak perempuan lima tahun, yang memeluk boneka kain berwarna pudar.</p><p>Siti tersenyum payah. ”Iya, musik hujan.”</p><p>Rara menggigil. Udara malam merayap masuk lewat celah-celah dinding. Angin membawa rasa asin dan dingin, bercampur bau tanah basah. Sementara Siti menambahkan kain di bawah pintu agar air tak masuk lebih jauh, suaminya, Wawan, baru pulang lembur dari pabrik garmen. Bajunya menempel di badan, bercampur keringat dan bau mesin jahit.</p><p>”Maaf lama, hujannya deras banget,” ujar Wawan, mengelap rambutnya yang basah.</p><p>Siti hanya mengangguk. Ia sibuk menahan air agar tak mengalir ke tempat tidur tipis di pojok ruang. Ember memenuhi ruangan, menampung tetesan dari berbagai sudut. Rumah itu ibarat kapal kecil yang sedang berjuang menantang badai.</p><p>Rara mengangkat wajah, matanya setengah terpejam. ”Ayah, Rara kedinginan....”</p><p>Wawan duduk di sampingnya, mengangkat tubuh kecil itu ke pangkuan. Ia merogoh jaket lusuh, menyampirkannya di punggung Rara. Wawan memejam sejenak, merasakan tubuh putrinya yang menggigil, seolah sedang menyimpan kesejukan dari luar.</p><p>”Maafin Ayah belum bisa ganti atapnya,” ucapnya pada Siti, pelan.</p><p>Siti tersenyum samar. ”Nggak apa, nanti kita cicil. Yang penting kita bareng.”</p><p>Hujan di luar semakin liar. Gemuruhnya mengguncang seng seperti genderang perang, seolah alam sedang menguji daya tahan mereka. Siti teringat cerita orang-orang di pabrik bahwa hujan bisa jadi berkah, tapi baginya, hujan malam ini seperti ujian baru dalam tumpukan ujian yang sudah tak terhitung.</p>",
+   "question": "Tentukan Benar atau Salah berdasarkan informasi dalam teks.",
+   "rows": [
+    {
+     "t": "Cerpen tersebut menggambarkan bahwa kebahagiaan keluarga hanya dapat dicapai jika kondisi ekonomi sudah mapan.",
+     "a": 1
+    },
+    {
+     "t": "Kepedulian Wawan terhadap Rara menunjukkan bahwa peran orang tua dalam keluarga sangat penting dalam kehidupan sehari-hari.",
+     "a": 0
+    },
+    {
+     "t": "Cerita ini mengajarkan bahwa menghadapi masalah bersama lebih baik daripada menyalahkan satu sama lain.",
+     "a": 0
+    }
+   ],
+   "explain": "“Yang penting kita bareng” menunjukkan kebersamaan, bukan kemapanan."
+  },
+  {
+   "n": 28,
+   "type": "pg",
+   "stimulus": "<p><b>Legenda Situ Bagendit</b></p><p>Di sebuah desa subur di Jawa Barat hiduplah seorang janda kaya raya bernama Nyai Bagendit. Setelah suaminya meninggal, ia mewarisi harta yang sangat melimpah. Namun, kekayaan itu justru membuatnya takut kehilangan segalanya dan jatuh miskin. Ketakutan tersebut menjadikannya sosok yang kikir, pelit, dan sombong. Ia tidak pernah mau berbagi, bahkan kepada warga desa yang sangat membutuhkan bantuan.</p><p>Nyai Bagendit sering memamerkan kekayaannya dan meminjamkan uang dengan bunga tinggi. Jika ada warga yang terlambat membayar utang, ia akan mengancam bahkan menyita harta mereka. Para pengawalnya pun terkenal kasar saat menagih utang. Akibat perlakuannya yang kejam dan tidak berperikemanusiaan, Nyai Bagendit dibenci oleh penduduk desa.</p><p>Suatu hari, ketika Nyai Bagendit sedang menghitung emas di halaman rumahnya, datanglah seorang pengemis tua yang kehausan dan meminta seteguk air. Dengan tatapan jijik, Nyai Bagendit mengusirnya dengan kasar. Pengemis itu hanya menunduk dan berkata bahwa Nyai Bagendit akan menyesali perbuatannya. Nyai Bagendit pun tertawa mengejek dan masuk ke dalam rumah.</p><p>Tanpa disadari, pengemis tua itu memiliki kesaktian. Ia menancapkan tongkatnya ke tanah di halaman rumah Nyai Bagendit. Ketika tongkat itu dicabut, air memancar deras dari dalam tanah dan semakin lama semakin meluap. Rumah dan desa perlahan tenggelam.</p><p>Nyai Bagendit panik dan berusaha menyelamatkan emasnya. Ia berteriak meminta tolong, namun warga desa telah menyelamatkan diri. Tak seorang pun menolongnya. Desa yang dahulu makmur pun berubah menjadi lautan air sebagai akibat keserakahan Nyai Bagendit.</p>",
+   "question": "Karakter tokoh Nyai Bagendit adalah ...",
+   "options": [
+    "dermawan dan penyayang",
+    "sabar dan rendah hati",
+    "kikir dan sombong",
+    "bijaksana dan adil"
+   ],
+   "answer": 2,
+   "explain": "Disebut langsung di paragraf pertama."
+  },
+  {
+   "n": 29,
+   "type": "multi",
+   "stimulus": "<p><b>Legenda Situ Bagendit</b></p><p>Di sebuah desa subur di Jawa Barat hiduplah seorang janda kaya raya bernama Nyai Bagendit. Setelah suaminya meninggal, ia mewarisi harta yang sangat melimpah. Namun, kekayaan itu justru membuatnya takut kehilangan segalanya dan jatuh miskin. Ketakutan tersebut menjadikannya sosok yang kikir, pelit, dan sombong. Ia tidak pernah mau berbagi, bahkan kepada warga desa yang sangat membutuhkan bantuan.</p><p>Nyai Bagendit sering memamerkan kekayaannya dan meminjamkan uang dengan bunga tinggi. Jika ada warga yang terlambat membayar utang, ia akan mengancam bahkan menyita harta mereka. Para pengawalnya pun terkenal kasar saat menagih utang. Akibat perlakuannya yang kejam dan tidak berperikemanusiaan, Nyai Bagendit dibenci oleh penduduk desa.</p><p>Suatu hari, ketika Nyai Bagendit sedang menghitung emas di halaman rumahnya, datanglah seorang pengemis tua yang kehausan dan meminta seteguk air. Dengan tatapan jijik, Nyai Bagendit mengusirnya dengan kasar. Pengemis itu hanya menunduk dan berkata bahwa Nyai Bagendit akan menyesali perbuatannya. Nyai Bagendit pun tertawa mengejek dan masuk ke dalam rumah.</p><p>Tanpa disadari, pengemis tua itu memiliki kesaktian. Ia menancapkan tongkatnya ke tanah di halaman rumah Nyai Bagendit. Ketika tongkat itu dicabut, air memancar deras dari dalam tanah dan semakin lama semakin meluap. Rumah dan desa perlahan tenggelam.</p><p>Nyai Bagendit panik dan berusaha menyelamatkan emasnya. Ia berteriak meminta tolong, namun warga desa telah menyelamatkan diri. Tak seorang pun menolongnya. Desa yang dahulu makmur pun berubah menjadi lautan air sebagai akibat keserakahan Nyai Bagendit.</p>",
+   "question": "Latar tempat dalam cerita tersebut adalah ...",
+   "options": [
+    "Sebuah desa subur di Jawa Barat.",
+    "Halaman rumah Nyai Bagendit",
+    "Ruang penyimpanan emas",
+    "Istana kerajaan"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explain": "Hanya desa dan halaman rumah yang disebut."
+  },
+  {
+   "n": 30,
+   "type": "table",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "stimulus": "<p><b>Legenda Situ Bagendit</b></p><p>Di sebuah desa subur di Jawa Barat hiduplah seorang janda kaya raya bernama Nyai Bagendit. Setelah suaminya meninggal, ia mewarisi harta yang sangat melimpah. Namun, kekayaan itu justru membuatnya takut kehilangan segalanya dan jatuh miskin. Ketakutan tersebut menjadikannya sosok yang kikir, pelit, dan sombong. Ia tidak pernah mau berbagi, bahkan kepada warga desa yang sangat membutuhkan bantuan.</p><p>Nyai Bagendit sering memamerkan kekayaannya dan meminjamkan uang dengan bunga tinggi. Jika ada warga yang terlambat membayar utang, ia akan mengancam bahkan menyita harta mereka. Para pengawalnya pun terkenal kasar saat menagih utang. Akibat perlakuannya yang kejam dan tidak berperikemanusiaan, Nyai Bagendit dibenci oleh penduduk desa.</p><p>Suatu hari, ketika Nyai Bagendit sedang menghitung emas di halaman rumahnya, datanglah seorang pengemis tua yang kehausan dan meminta seteguk air. Dengan tatapan jijik, Nyai Bagendit mengusirnya dengan kasar. Pengemis itu hanya menunduk dan berkata bahwa Nyai Bagendit akan menyesali perbuatannya. Nyai Bagendit pun tertawa mengejek dan masuk ke dalam rumah.</p><p>Tanpa disadari, pengemis tua itu memiliki kesaktian. Ia menancapkan tongkatnya ke tanah di halaman rumah Nyai Bagendit. Ketika tongkat itu dicabut, air memancar deras dari dalam tanah dan semakin lama semakin meluap. Rumah dan desa perlahan tenggelam.</p><p>Nyai Bagendit panik dan berusaha menyelamatkan emasnya. Ia berteriak meminta tolong, namun warga desa telah menyelamatkan diri. Tak seorang pun menolongnya. Desa yang dahulu makmur pun berubah menjadi lautan air sebagai akibat keserakahan Nyai Bagendit.</p>",
+   "question": "Hal-hal apa sajakah yang sesuai dengan tema dongeng tersebut?",
+   "rows": [
+    {
+     "t": "Tema cerita tercermin dari perubahan desa yang awalnya makmur menjadi tenggelam akibat sifat tokoh utama.",
+     "a": 0
+    },
+    {
+     "t": "Karakter pengemis tua tidak berkaitan dengan tema cerita karena hanya berperan sebagai tokoh tambahan.",
+     "a": 1
+    },
+    {
+     "t": "Peristiwa banjir yang menenggelamkan desa sesuai dengan tema cerita sebagai hukuman atas perilaku sombong dan tidak peduli terhadap sesama.",
+     "a": 0
+    }
+   ],
+   "explain": "Pengemis tua justru memicu hukuman atas keserakahan."
+  }
+ ]
+}
 ];
 
 window.SOAL_TKA = SOAL_TKA;

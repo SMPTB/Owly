@@ -1,6 +1,6 @@
 # Naskah soal dari sekolah
 
-Halaman `bank-soal.html` menautkan lima PDF dari folder ini. Taruh file aslinya
+Halaman `bank-soal.html` menautkan enam PDF dari folder ini. Taruh file aslinya
 di sini dengan nama persis seperti berikut:
 
 | Nama file | Isi |
@@ -10,6 +10,7 @@ di sini dengan nama persis seperti berikut:
 | `pretest-tka-numerasi-2026-2027.pdf` | Soal Pretest TKA Numerasi, 2026/2027 |
 | `pretest-tka-literasi-2026-2027.pdf` | Soal Pretest TKA Literasi, 2026/2027 |
 | `tka-hard-matematika.pdf` | TKA Hard, Matematika SMP/MTs, 30 soal |
+| `tka-hard-bahasa-indonesia.pdf` | TKA Hard, Bahasa Indonesia SMP/MTs, 30 soal |
 
 Selama berkasnya belum ada, tombolnya berubah jadi tanda “Belum diunggah” dan
 tidak bisa diklik. Setelah PDF disalin ke folder ini, muat ulang halaman dan
