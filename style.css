@@ -2414,3 +2414,19 @@ a.subj-row:hover .subj-row__top b { text-decoration: underline; }
 .bahas__tabel td.is-salah { color: #D6AAA0; }
 .bahas__jelas { padding: 10px 12px; border-left: 2px solid var(--gold); background: var(--surface-2); border-radius: 0 10px 10px 0; line-height: 1.6; }
 .bahas__jelas p { margin: 4px 0 0; }
+
+/* tabel data di dalam soal & tabel jawaban banyak kolom */
+.tka__data { border-collapse: collapse; margin: 8px 0; font-size: 12.5px; max-width: 100%; }
+.tka__data td { border: 1px solid var(--border-2); padding: 5px 9px; text-align: center; }
+@media (max-width: 480px) {
+  .tka__tabel th, .tka__tabel td { padding: 9px 5px; }
+  .tka__tabel thead th:not(:first-child) { width: 46px; letter-spacing: 0; }
+}
+.tka__stimulus { overflow-wrap: anywhere; }
+.tka__tabel td:first-child { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .tka__tabel thead th { font-size: 8px; text-transform: none; }
+  .tka__tabel th, .tka__tabel td { padding-left: 2px; padding-right: 2px; }
+  .tka__tabel thead th:not(:first-child) { width: auto; }
+  .tka__tabel tbody td:first-child { font-size: 12px; }
+}

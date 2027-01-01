@@ -76,6 +76,8 @@
           '<button class="tka__pick" type="button" data-pilih="mtk"><b>Matematika</b><span>25 soal · 70 menit</span></button>' +
           '<button class="tka__pick" type="button" data-pilih="hard"><b>Matematika · Hard</b><span>30 soal · 70 menit</span></button>' +
           '<button class="tka__pick" type="button" data-pilih="hardind"><b>Bahasa Indonesia · Hard</b><span>30 soal · 70 menit</span></button>' +
+          '<button class="tka__pick" type="button" data-pilih="qrlit"><b>Literasi SMP</b><span>25 soal · 70 menit</span></button>' +
+          '<button class="tka__pick" type="button" data-pilih="qrnum"><b>Numerasi SMP</b><span>35 soal · 70 menit</span></button>' +
         '</div>' +
         '<ul class="tka__aturan">' +
           '<li>Waktu terus berjalan walau halaman ditutup atau ponsel dimatikan.</li>' +
@@ -228,7 +230,7 @@
   }
 
   /* ---------- Pembahasan & kunci jawaban ---------- */
-  const singkat = c => String(c).split(' ')[0].charAt(0);
+  const singkat = c => /^([\d.,\/]+|.)$/.test(String(c)) ? String(c) : String(c).charAt(0);
 
   function kunciSingkat(q) {
     if (q.type === 'table') return q.rows.map(r => singkat(q.cols[r.a])).join(' ');

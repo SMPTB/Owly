@@ -169,7 +169,8 @@
      Dua naskah (Literasi + Numerasi) digabung menjadi satu set, urut
      seperti aslinya: nomor 1–30 Bahasa Indonesia, 31–55 Matematika. */
   const NASKAH_PRETEST = ['pretest-ind', 'pretest-mtk'];
-  const NASKAH_HARD = { hard: ['tka-hard-mtk'], hardind: ['tka-hard-ind'] };
+  const NASKAH_HARD = { hard: ['tka-hard-mtk'], hardind: ['tka-hard-ind'],
+    qrlit: ['tka-qr-lit'], qrnum: ['tka-qr-num'] };
 
   function susunNaskah(pilihan) {
     const mentah = window.SOAL_TKA || [];
@@ -254,9 +255,10 @@
     try { localStorage.removeItem(KUNCI); } catch (e) { /* diblokir */ }
   }
 
-  /* pilihan: 'ind' (30 soal), 'mtk' (25 soal), 'hard' (30 soal Matematika), 'hardind' (30 soal Bahasa Indonesia), atau kosong untuk keduanya */
+  /* pilihan: 'ind' (30 soal), 'mtk' (25 soal), 'hard' (30 soal Matematika), 'hardind' (30 soal Bahasa Indonesia),
+     'qrlit' (25 soal Literasi), 'qrnum' (35 soal Numerasi), atau kosong untuk keduanya */
   function mulai(pilihan) {
-    const bagian = ['ind', 'mtk', 'hard', 'hardind'].indexOf(pilihan) >= 0 ? pilihan : 'semua';
+    const bagian = ['ind', 'mtk', 'hard', 'hardind', 'qrlit', 'qrnum'].indexOf(pilihan) >= 0 ? pilihan : 'semua';
     const sekarang = Date.now();
     const s = {
       v: 1,

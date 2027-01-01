@@ -2121,3 +2121,1213 @@ const SOAL_TKA = [
 ];
 
 window.SOAL_TKA = SOAL_TKA;
+
+// --- QR literasi & numerasi ---
+SOAL_TKA.push(
+{
+ "id": "tka-qr-lit",
+ "nama": "Latihan Literasi SMP",
+ "subject": "ind",
+ "tanggal": "Januari 2027",
+ "asal": "QR4 Soal Literasi SMP/MTs",
+ "catatan": "Soal uraian tidak dimasukkan karena tidak bisa dinilai otomatis.",
+ "soal": [
+  {
+   "n": 1,
+   "type": "pg",
+   "stimulus": "<p><b>Mengenang 9 Tahun Kepergian Steve Jobs</b></p><p>Jakarta, Nusantaratv.com - Meninggalnya Steve Jobs pada 5 Oktober 2011 menimbulkan gelombang kejut yang dahsyat di seluruh dunia. Belum pernah terjadi sebelumnya, meninggalnya seorang CEO memengaruhi banyak orang di seluruh dunia begitu kuatnya.</p><p>Di luar karakternya yang terkenal sebagai seorang tiran, Steve Jobs memiliki citra positif sebagai seorang visioner yang bukan saja menghadirkan produk-produk yang mengubah arah dunia, tetapi juga memberikan solusi pada banyak bidang yang terdampak oleh laju teknologi secara elegan.</p><p>Orang mengasosiasikannya dengan iPhone dan iPod yang mereka bawa setiap hari, dengan MacBook dan iMac yang membantu mereka menyelesaikan pekerjaan dan memberikan cakrawala baru dalam kehidupan sehari-hari.</p><p>Microsoft, musuh abadi Apple, ikut mengumumkan pernyataan turut berdukacita. Sementara Barack Obama berujar, “Steve Jobs sebagai salah seorang inovator terbaik Amerika yang cukup berani untuk ‘berpikir berbeda’, cukup yakin bahwa dia dapat mengubah dunia, dan cukup berbakat untuk mewujudkannya.”</p><p>Salah seorang sahabat dekat Steve Jobs mengatakan bahwa rasa percaya diri dan pola pikir pendiri Apple itu telah menyebabkan penyakitnya tidak bisa disembuhkan.</p><p>Salah seorang wakil presiden Apple bernama Avie Tevania yang bekerja sama dengan Jobs sejak 1997 bercerita bahwa sahabatnya itu mempunyai “reality distortion field”, kelainan yang justru membuatnya bisa membantu orang lain untuk meraih sesuatu yang mustahil.</p><p>“Reality distortion field” merupakan sebuah istilah yang pertama kali diperkenalkan oleh Budd Terrible, seorang pakar piranti lunak Apple, untuk menjelaskan karisma yang dimiliki Jobs. Ia bersama Jobs mengembangkan piranti lunak Macintosh, produk yang menjadi pioner komputer modern.</p><p>Hal yang sama yang kemudian mendorong Jobs untuk menolak cara pengobatan konvensional atas penyakit kanker yang dia derita ketika penyakit itu masih berada pada tahap awal. Sebaliknya, dia memutuskan untuk mencari pengobatan alternatif dengan terapi dan menjaga pola makan.</p><p>“Steve bukan orang biasa dan ketika dia harus menyembuhkan penyakitnya dia sangat senang menggunakan metode pengobatan alternatif. Saya kira dia sangat yakin dengan cara yang tidak biasa dia bisa menyembuhkan dirinya sendiri,” cerita Avie.</p><p>Jobs meninggal pada 5 Oktober 2011, pada usia 56, setelah delapan tahun bergulat dengan penyakit kanker pankreas. Jenis kanker pankreas yang dia derita adalah insulinoma, yang berbeda dengan jenis kanker lainnya karena masih bisa disembuhkan khususnya melalui cara operasi. Dokter merekomendasikannya untuk menjalani operasi, tetapi Jobs ngotot untuk menjalani pengobatan alternatif. Jobs baru mau menjalani operasi pada 2004. Namun, ketika itu kankernya telah menjalar luas ke organ yang lain.</p>",
+   "question": "Kematian Steve Jobs menimbulkan gelombang kejut bagi masyarakat dunia. Hal tersebut disebabkan oleh …",
+   "options": [
+    "Steve Jobs merupakan musuh Bill Gates, pendiri Microsoft.",
+    "Steve Jobs seorang visioner yang mendirikan perusahaan teknologi besar.",
+    "Steve Jobs merupakan warga Amerika yang berteman baik dengan Barack Obama.",
+    "Steve Jobs merupakan inovator Amerika yang menderita penyakit kanker."
+   ],
+   "answer": 1,
+   "explain": "Teks menggambarkan Jobs sebagai visioner yang produknya mengubah arah dunia."
+  },
+  {
+   "n": 2,
+   "type": "table",
+   "stimulus": "<p><b>Mengenang 9 Tahun Kepergian Steve Jobs</b></p><p>Jakarta, Nusantaratv.com - Meninggalnya Steve Jobs pada 5 Oktober 2011 menimbulkan gelombang kejut yang dahsyat di seluruh dunia. Belum pernah terjadi sebelumnya, meninggalnya seorang CEO memengaruhi banyak orang di seluruh dunia begitu kuatnya.</p><p>Di luar karakternya yang terkenal sebagai seorang tiran, Steve Jobs memiliki citra positif sebagai seorang visioner yang bukan saja menghadirkan produk-produk yang mengubah arah dunia, tetapi juga memberikan solusi pada banyak bidang yang terdampak oleh laju teknologi secara elegan.</p><p>Orang mengasosiasikannya dengan iPhone dan iPod yang mereka bawa setiap hari, dengan MacBook dan iMac yang membantu mereka menyelesaikan pekerjaan dan memberikan cakrawala baru dalam kehidupan sehari-hari.</p><p>Microsoft, musuh abadi Apple, ikut mengumumkan pernyataan turut berdukacita. Sementara Barack Obama berujar, “Steve Jobs sebagai salah seorang inovator terbaik Amerika yang cukup berani untuk ‘berpikir berbeda’, cukup yakin bahwa dia dapat mengubah dunia, dan cukup berbakat untuk mewujudkannya.”</p><p>Salah seorang sahabat dekat Steve Jobs mengatakan bahwa rasa percaya diri dan pola pikir pendiri Apple itu telah menyebabkan penyakitnya tidak bisa disembuhkan.</p><p>Salah seorang wakil presiden Apple bernama Avie Tevania yang bekerja sama dengan Jobs sejak 1997 bercerita bahwa sahabatnya itu mempunyai “reality distortion field”, kelainan yang justru membuatnya bisa membantu orang lain untuk meraih sesuatu yang mustahil.</p><p>“Reality distortion field” merupakan sebuah istilah yang pertama kali diperkenalkan oleh Budd Terrible, seorang pakar piranti lunak Apple, untuk menjelaskan karisma yang dimiliki Jobs. Ia bersama Jobs mengembangkan piranti lunak Macintosh, produk yang menjadi pioner komputer modern.</p><p>Hal yang sama yang kemudian mendorong Jobs untuk menolak cara pengobatan konvensional atas penyakit kanker yang dia derita ketika penyakit itu masih berada pada tahap awal. Sebaliknya, dia memutuskan untuk mencari pengobatan alternatif dengan terapi dan menjaga pola makan.</p><p>“Steve bukan orang biasa dan ketika dia harus menyembuhkan penyakitnya dia sangat senang menggunakan metode pengobatan alternatif. Saya kira dia sangat yakin dengan cara yang tidak biasa dia bisa menyembuhkan dirinya sendiri,” cerita Avie.</p><p>Jobs meninggal pada 5 Oktober 2011, pada usia 56, setelah delapan tahun bergulat dengan penyakit kanker pankreas. Jenis kanker pankreas yang dia derita adalah insulinoma, yang berbeda dengan jenis kanker lainnya karena masih bisa disembuhkan khususnya melalui cara operasi. Dokter merekomendasikannya untuk menjalani operasi, tetapi Jobs ngotot untuk menjalani pengobatan alternatif. Jobs baru mau menjalani operasi pada 2004. Namun, ketika itu kankernya telah menjalar luas ke organ yang lain.</p>",
+   "question": "Menurut teks tersebut, Steve Jobs layak disebut sebagai …",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Pencipta komputer",
+     "a": 1
+    },
+    {
+     "t": "Penyintas kanker",
+     "a": 1
+    },
+    {
+     "t": "Penemu teknologi",
+     "a": 0
+    }
+   ],
+   "explain": "Jobs mengembangkan produk teknologi, tetapi bukan pencipta komputer. Ia meninggal karena kanker, jadi bukan penyintas."
+  },
+  {
+   "n": 3,
+   "type": "pg",
+   "stimulus": "<p><b>Mengenang 9 Tahun Kepergian Steve Jobs</b></p><p>Jakarta, Nusantaratv.com - Meninggalnya Steve Jobs pada 5 Oktober 2011 menimbulkan gelombang kejut yang dahsyat di seluruh dunia. Belum pernah terjadi sebelumnya, meninggalnya seorang CEO memengaruhi banyak orang di seluruh dunia begitu kuatnya.</p><p>Di luar karakternya yang terkenal sebagai seorang tiran, Steve Jobs memiliki citra positif sebagai seorang visioner yang bukan saja menghadirkan produk-produk yang mengubah arah dunia, tetapi juga memberikan solusi pada banyak bidang yang terdampak oleh laju teknologi secara elegan.</p><p>Orang mengasosiasikannya dengan iPhone dan iPod yang mereka bawa setiap hari, dengan MacBook dan iMac yang membantu mereka menyelesaikan pekerjaan dan memberikan cakrawala baru dalam kehidupan sehari-hari.</p><p>Microsoft, musuh abadi Apple, ikut mengumumkan pernyataan turut berdukacita. Sementara Barack Obama berujar, “Steve Jobs sebagai salah seorang inovator terbaik Amerika yang cukup berani untuk ‘berpikir berbeda’, cukup yakin bahwa dia dapat mengubah dunia, dan cukup berbakat untuk mewujudkannya.”</p><p>Salah seorang sahabat dekat Steve Jobs mengatakan bahwa rasa percaya diri dan pola pikir pendiri Apple itu telah menyebabkan penyakitnya tidak bisa disembuhkan.</p><p>Salah seorang wakil presiden Apple bernama Avie Tevania yang bekerja sama dengan Jobs sejak 1997 bercerita bahwa sahabatnya itu mempunyai “reality distortion field”, kelainan yang justru membuatnya bisa membantu orang lain untuk meraih sesuatu yang mustahil.</p><p>“Reality distortion field” merupakan sebuah istilah yang pertama kali diperkenalkan oleh Budd Terrible, seorang pakar piranti lunak Apple, untuk menjelaskan karisma yang dimiliki Jobs. Ia bersama Jobs mengembangkan piranti lunak Macintosh, produk yang menjadi pioner komputer modern.</p><p>Hal yang sama yang kemudian mendorong Jobs untuk menolak cara pengobatan konvensional atas penyakit kanker yang dia derita ketika penyakit itu masih berada pada tahap awal. Sebaliknya, dia memutuskan untuk mencari pengobatan alternatif dengan terapi dan menjaga pola makan.</p><p>“Steve bukan orang biasa dan ketika dia harus menyembuhkan penyakitnya dia sangat senang menggunakan metode pengobatan alternatif. Saya kira dia sangat yakin dengan cara yang tidak biasa dia bisa menyembuhkan dirinya sendiri,” cerita Avie.</p><p>Jobs meninggal pada 5 Oktober 2011, pada usia 56, setelah delapan tahun bergulat dengan penyakit kanker pankreas. Jenis kanker pankreas yang dia derita adalah insulinoma, yang berbeda dengan jenis kanker lainnya karena masih bisa disembuhkan khususnya melalui cara operasi. Dokter merekomendasikannya untuk menjalani operasi, tetapi Jobs ngotot untuk menjalani pengobatan alternatif. Jobs baru mau menjalani operasi pada 2004. Namun, ketika itu kankernya telah menjalar luas ke organ yang lain.</p>",
+   "question": "Kondisi sosial budaya yang digambarkan dalam teks tersebut memberikan gambaran tentang …",
+   "options": [
+    "kemajuan teknologi",
+    "kemunduran sistem kesehatan",
+    "berkembangnya pengobatan alternatif",
+    "banyaknya permasalahan di bidang teknologi"
+   ],
+   "answer": 0,
+   "explain": "Ide pokok teks berkisar pada inovasi dan laju teknologi."
+  },
+  {
+   "n": 4,
+   "type": "pg",
+   "stimulus": "<p><b>Keuntungan Bisnis Tanaman Porang: Potensi Ekspor Hingga Rp11,31 M</b></p><p>Tanaman porang tengah populer dibicarakan masyarakat, lantaran kisah sukses petaninya yang berhasil menjadi miliarder karena bisnis ekspor umbi-umbian ini. Porang atau dikenal juga dengan nama iles-iles adalah tanaman umbi-umbian dari spesies Amorphophallus muelleri. Porang adalah tanaman yang toleran dengan naungan hingga 60%. Porang dapat tumbuh pada jenis tanah apa saja di ketinggian 0 sampai 700 mdpl. Bahkan, sifat tanaman tersebut memungkinkan dibudidayakan di lahan hutan di bawah naungan tegakan tanaman lain. Bibitnya biasa diambil dari potongan umbi batang maupun umbi yang telah memiliki titik tumbuh atau umbi katak (bubil) yang ditanam secara langsung.</p><p>Porang memiliki banyak manfaat, di antaranya digunakan untuk bahan baku tepung, kosmetik, penjernih air, juga untuk pembuatan lem dan “jelly” yang beberapa tahun terakhir kerap diekspor ke negeri Jepang. Umbi porang banyak mengandung glucomannan berbentuk tepung. Glucomannan merupakan serat alami yang larut dalam air, biasa digunakan sebagai aditif makanan sebagai emulsifier dan pengental. Bahkan, dapat digunakan sebagai bahan pembuatan lem ramah lingkungan dan pembuatan komponen pesawat terbang, demikian dilansir laman resmi Kementerian Pertanian.</p><p>Dikutip dari Pertanian.go.id, tanaman porang memiliki nilai strategis untuk dikembangkan karena mempunyai peluang yang cukup besar untuk diekspor. Catatan Badan Karantina Pertanian menyebutkan ekspor porang pada tahun 2018 tercatat sebanyak 254 ton, dengan nilai ekspor yang mencapai Rp11,31 miliar ke negara Jepang, Tiongkok, Vietnam, Australia, dan sebagainya.</p><p>“Harga porang bisa mencapai Rp2.500/kg. Satu umbinya mencapai berat 4 kilogram,” ujar Gubernur Jawa Timur Khofifah Indar Parawansa saat mengunjungi pembudi daya porang di wilayah Nganjuk. Ia menambahkan bahwa dalam hitungan normal 100 pohon Porang bisa menghasilkan Rp1 juta.</p><p>Untuk luasan 1 hektare, menurutnya, bisa ditanam sebanyak 6.000 bibit sehingga bisa menghasilkan 24 ton/hektare, yakni dengan penghitungan 6.000 dikalikan 4 kilogram.</p><p>“Dengan demikian, dalam hitungan kasar, jika satu hektare bisa menghasilkan 24 ton, dan dikalikan dengan harga Rp2.500/kilogram, kurang lebih bisa menghasilkan Rp60 juta,” katanya. Umbi porang saat ini masih banyak yang berasal dari hutan dan belum banyak dibudidayakan.</p>",
+   "question": "“Dikutip dari Pertanian.go.id, tanaman porang memiliki nilai strategis untuk dikembangkan karena mempunyai peluang yang cukup besar untuk diekspor.” Apa yang dimaksud dengan kata “strategis” pada kalimat tersebut?",
+   "options": [
+    "Berkaitan dengan perekonomian",
+    "Berhubungan dengan siasat",
+    "Berkaitan dengan keuntungan",
+    "Berkaitan dengan penggunaan sumber daya"
+   ],
+   "answer": 2,
+   "explain": "Konteks kalimatnya tentang peluang ekspor, yaitu keuntungan."
+  },
+  {
+   "n": 5,
+   "type": "multi",
+   "stimulus": "<p><b>Keuntungan Bisnis Tanaman Porang: Potensi Ekspor Hingga Rp11,31 M</b></p><p>Tanaman porang tengah populer dibicarakan masyarakat, lantaran kisah sukses petaninya yang berhasil menjadi miliarder karena bisnis ekspor umbi-umbian ini. Porang atau dikenal juga dengan nama iles-iles adalah tanaman umbi-umbian dari spesies Amorphophallus muelleri. Porang adalah tanaman yang toleran dengan naungan hingga 60%. Porang dapat tumbuh pada jenis tanah apa saja di ketinggian 0 sampai 700 mdpl. Bahkan, sifat tanaman tersebut memungkinkan dibudidayakan di lahan hutan di bawah naungan tegakan tanaman lain. Bibitnya biasa diambil dari potongan umbi batang maupun umbi yang telah memiliki titik tumbuh atau umbi katak (bubil) yang ditanam secara langsung.</p><p>Porang memiliki banyak manfaat, di antaranya digunakan untuk bahan baku tepung, kosmetik, penjernih air, juga untuk pembuatan lem dan “jelly” yang beberapa tahun terakhir kerap diekspor ke negeri Jepang. Umbi porang banyak mengandung glucomannan berbentuk tepung. Glucomannan merupakan serat alami yang larut dalam air, biasa digunakan sebagai aditif makanan sebagai emulsifier dan pengental. Bahkan, dapat digunakan sebagai bahan pembuatan lem ramah lingkungan dan pembuatan komponen pesawat terbang, demikian dilansir laman resmi Kementerian Pertanian.</p><p>Dikutip dari Pertanian.go.id, tanaman porang memiliki nilai strategis untuk dikembangkan karena mempunyai peluang yang cukup besar untuk diekspor. Catatan Badan Karantina Pertanian menyebutkan ekspor porang pada tahun 2018 tercatat sebanyak 254 ton, dengan nilai ekspor yang mencapai Rp11,31 miliar ke negara Jepang, Tiongkok, Vietnam, Australia, dan sebagainya.</p><p>“Harga porang bisa mencapai Rp2.500/kg. Satu umbinya mencapai berat 4 kilogram,” ujar Gubernur Jawa Timur Khofifah Indar Parawansa saat mengunjungi pembudi daya porang di wilayah Nganjuk. Ia menambahkan bahwa dalam hitungan normal 100 pohon Porang bisa menghasilkan Rp1 juta.</p><p>Untuk luasan 1 hektare, menurutnya, bisa ditanam sebanyak 6.000 bibit sehingga bisa menghasilkan 24 ton/hektare, yakni dengan penghitungan 6.000 dikalikan 4 kilogram.</p><p>“Dengan demikian, dalam hitungan kasar, jika satu hektare bisa menghasilkan 24 ton, dan dikalikan dengan harga Rp2.500/kilogram, kurang lebih bisa menghasilkan Rp60 juta,” katanya. Umbi porang saat ini masih banyak yang berasal dari hutan dan belum banyak dibudidayakan.</p>",
+   "question": "Dari teks tersebut, kita bisa memahami bahwa …",
+   "options": [
+    "Tanaman porang memiliki daya jual yang baik.",
+    "Bertani porang dapat mengubah nasib petani menjadi lebih baik.",
+    "Porang merupakan tanaman yang diimpor dari negara lain.",
+    "Porang memiliki manfaat yang dibutuhkan oleh negara lain.",
+    "Tanaman porang di Indonesia belum berkembang seperti di negara lain."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explain": "Porang bernilai jual tinggi, ada petani yang sukses, dan diekspor (bukan diimpor)."
+  },
+  {
+   "n": 6,
+   "type": "multi",
+   "stimulus": "<p><b>Keuntungan Bisnis Tanaman Porang: Potensi Ekspor Hingga Rp11,31 M</b></p><p>Tanaman porang tengah populer dibicarakan masyarakat, lantaran kisah sukses petaninya yang berhasil menjadi miliarder karena bisnis ekspor umbi-umbian ini. Porang atau dikenal juga dengan nama iles-iles adalah tanaman umbi-umbian dari spesies Amorphophallus muelleri. Porang adalah tanaman yang toleran dengan naungan hingga 60%. Porang dapat tumbuh pada jenis tanah apa saja di ketinggian 0 sampai 700 mdpl. Bahkan, sifat tanaman tersebut memungkinkan dibudidayakan di lahan hutan di bawah naungan tegakan tanaman lain. Bibitnya biasa diambil dari potongan umbi batang maupun umbi yang telah memiliki titik tumbuh atau umbi katak (bubil) yang ditanam secara langsung.</p><p>Porang memiliki banyak manfaat, di antaranya digunakan untuk bahan baku tepung, kosmetik, penjernih air, juga untuk pembuatan lem dan “jelly” yang beberapa tahun terakhir kerap diekspor ke negeri Jepang. Umbi porang banyak mengandung glucomannan berbentuk tepung. Glucomannan merupakan serat alami yang larut dalam air, biasa digunakan sebagai aditif makanan sebagai emulsifier dan pengental. Bahkan, dapat digunakan sebagai bahan pembuatan lem ramah lingkungan dan pembuatan komponen pesawat terbang, demikian dilansir laman resmi Kementerian Pertanian.</p><p>Dikutip dari Pertanian.go.id, tanaman porang memiliki nilai strategis untuk dikembangkan karena mempunyai peluang yang cukup besar untuk diekspor. Catatan Badan Karantina Pertanian menyebutkan ekspor porang pada tahun 2018 tercatat sebanyak 254 ton, dengan nilai ekspor yang mencapai Rp11,31 miliar ke negara Jepang, Tiongkok, Vietnam, Australia, dan sebagainya.</p><p>“Harga porang bisa mencapai Rp2.500/kg. Satu umbinya mencapai berat 4 kilogram,” ujar Gubernur Jawa Timur Khofifah Indar Parawansa saat mengunjungi pembudi daya porang di wilayah Nganjuk. Ia menambahkan bahwa dalam hitungan normal 100 pohon Porang bisa menghasilkan Rp1 juta.</p><p>Untuk luasan 1 hektare, menurutnya, bisa ditanam sebanyak 6.000 bibit sehingga bisa menghasilkan 24 ton/hektare, yakni dengan penghitungan 6.000 dikalikan 4 kilogram.</p><p>“Dengan demikian, dalam hitungan kasar, jika satu hektare bisa menghasilkan 24 ton, dan dikalikan dengan harga Rp2.500/kilogram, kurang lebih bisa menghasilkan Rp60 juta,” katanya. Umbi porang saat ini masih banyak yang berasal dari hutan dan belum banyak dibudidayakan.</p>",
+   "question": "Bagaimana Anda memperkirakan masa depan budi daya porang?",
+   "options": [
+    "Budi daya porang akan berkembang karena porang memiliki harga jual yang sangat mahal.",
+    "Harga porang akan semakin menurun karena semakin banyak yang membudidayakannya.",
+    "Petani umbi-umbian akan tertarik untuk membudidayakan porang.",
+    "Banyak warga yang merambah hutan untuk mendapatkan porang.",
+    "Petani porang akan mendapatkan keuntungan ratusan juta rupiah dari hasil panen porang."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Teks menyebut hasil 1 hektare kira-kira Rp60 juta, jadi “ratusan juta” tidak didukung teks. (Kunci buku ikut mencentang pernyataan itu.)"
+  },
+  {
+   "n": 7,
+   "type": "pg",
+   "stimulus": "<p>Menurut WHO, penggunaan masker merupakan bagian dari rangkaian komprehensif langkah pencegahan dan pengendalian yang dapat membatasi penyebaran penyakit-penyakit virus saluran pernapasan tertentu, termasuk COVID-19. Masker dapat digunakan, baik untuk melindungi orang yang sehat maupun untuk mengendalikan sumber penularan dari orang yang sakit. Tujuan pemakaian masker adalah mencegah pemakai yang terinfeksi menyebarkan virus kepada orang lain (pengendalian sumber) dan/atau memberikan perlindungan kepada pemakai yang sehat terhadap infeksi (pencegahan).</p><a href=\"soal/qr-literasi/masker.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/masker.png\" alt=\"Poster tingkat penularan dengan dan tanpa masker\" loading=\"lazy\"></a>",
+   "question": "Kalimat mana yang bisa mewakili keseluruhan isi poster tersebut?",
+   "options": [
+    "Penggunaan masker bagi yang sakit lebih penting daripada yang sehat.",
+    "Penularan di Indonesia mencapai 5% karena yang menggunakan masker hanya orang sakit saja.",
+    "Pemerintah harus menyediakan masker lebih banyak agar dapat digunakan oleh orang sakit ataupun orang sehat.",
+    "Penggunaan masker, baik untuk penderita COVID-19 maupun orang sehat, dapat menurunkan risiko penularan menjadi 1,5%."
+   ],
+   "answer": 3,
+   "explain": "Kesimpulan di bagian bawah poster: pakai masker menurunkan risiko tertular menjadi 1,5%."
+  },
+  {
+   "n": 8,
+   "type": "pg",
+   "stimulus": "<a href=\"soal/qr-literasi/poster-masker.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/poster-masker.png\" alt=\"Poster Pakai Masker Bukan Hanya untuk yang Sakit Saja\" loading=\"lazy\"></a>",
+   "question": "Mengapa di bagian atas poster ini terdapat logo Kementerian Kesehatan RI dan Gerakan Masyarakat Hidup Sehat (GERMAS)?",
+   "options": [
+    "Agar pembaca bisa meyakini cara memakai masker yang baik sesuai dengan ketentuan (standar) dari Kemenkes RI.",
+    "Aksi GERMAS yang menjadi program pemerintah harus disosialisasikan kepada masyarakat.",
+    "Memperlihatkan kekuatan ide dari Kemenkes RI dan GERMAS dalam memberikan informasi kepada masyarakat tentang kesehatan.",
+    "Karena poster tersebut merupakan produk resmi yang dikeluarkan oleh Kemenkes RI melalui program GERMAS."
+   ],
+   "answer": 3,
+   "explain": "Logo menunjukkan siapa penerbit resmi poster."
+  },
+  {
+   "n": 9,
+   "type": "pg",
+   "stimulus": "<a href=\"soal/qr-literasi/dua-poster.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/dua-poster.png\" alt=\"Poster 1 Jaga Jarak dan Poster 2 Pakai Masker\" loading=\"lazy\"></a>",
+   "question": "Apa hubungan antara Poster 1 tentang jaga jarak dan Poster 2 tentang pakai masker?",
+   "options": [
+    "Poster 2 mengulangi informasi yang ada di Poster 1.",
+    "Poster 1 merupakan bagian yang tidak terpisahkan dari informasi di Poster 2.",
+    "Poster 2 adalah kesimpulan dari informasi yang ada di Poster 1.",
+    "Poster 1 menjelaskan secara terperinci informasi dalam Poster 2."
+   ],
+   "answer": 1,
+   "explain": "Jaga jarak adalah salah satu cara pencegahan yang juga disebut di Poster 2."
+  },
+  {
+   "n": 10,
+   "type": "pg",
+   "stimulus": "<p><b>Infografik 1</b></p><a href=\"soal/qr-literasi/tips-imun.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/tips-imun.png\" alt=\"Tips jaga daya tahan tubuh dari virus corona\" loading=\"lazy\"></a><p><b>Infografik 2</b></p><a href=\"soal/qr-literasi/buah-sayur.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/buah-sayur.png\" alt=\"Manfaat konsumsi buah dan sayur\" loading=\"lazy\"></a>",
+   "question": "Fakta: “Tubuh memerlukan nutrisi serat sekitar 30 g per hari dari sayur dan buah-buahan.” Pernyataan yang sesuai dengan fakta tersebut jika dikaitkan dengan isi infografik adalah …",
+   "options": [
+    "Buah dan sayur yang kaya vitamin C membantu meningkatkan kekebalan tubuh.",
+    "Serat yang terkandung dalam buah dan sayur dapat menurunkan kolesterol, membuat cepat kenyang, dan melancarkan pencernaan.",
+    "Konsumsi buah, sayur, dan suplemen tambahan lainnya.",
+    "Hindari dehidrasi karena virus lebih mudah menyerang bila daya tahan tubuh menurun karena kurang cairan."
+   ],
+   "answer": 1,
+   "explain": "Faktanya tentang serat, jadi yang dibahas adalah manfaat serat."
+  },
+  {
+   "n": 11,
+   "type": "multi",
+   "stimulus": "<p><b>Infografik 1</b></p><a href=\"soal/qr-literasi/tips-imun.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/tips-imun.png\" alt=\"Tips jaga daya tahan tubuh dari virus corona\" loading=\"lazy\"></a><p><b>Infografik 2</b></p><a href=\"soal/qr-literasi/buah-sayur.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/buah-sayur.png\" alt=\"Manfaat konsumsi buah dan sayur\" loading=\"lazy\"></a>",
+   "question": "“Tak harus selalu meminum susu, buah dan sayur seperti bayam, lobak, alpukat, dan jeruk juga menjadi sumber kalsium yang baik.” Simpulan yang tepat adalah …",
+   "options": [
+    "Sumber kalsium hanya didapatkan dari susu.",
+    "Buah dan sayur merupakan sumber kalsium yang sangat baik.",
+    "Kesehatan tulang dan gigi menunjang imunitas tubuh.",
+    "Keseimbangan sumber kalsium dari susu serta buah dan sayur."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explain": "Kalsium bisa didapat dari buah dan sayur, tidak hanya dari susu."
+  },
+  {
+   "n": 12,
+   "type": "pg",
+   "stimulus": "<a href=\"soal/qr-literasi/vaksin.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/vaksin.png\" alt=\"Daftar prioritas penerima vaksin COVID-19\" loading=\"lazy\"></a><p>Vaksin virus Corona diperkirakan dapat didistribusikan dan disuntikkan ke masyarakat mulai Januari 2021 mendatang. Hingga akhir 2021, pemerintah menargetkan ada 102 juta orang yang menjalani vaksinasi (disampaikan Airlangga Hartarto, 28/9/2020).</p><p>Vaksinasi akan dilakukan dalam lima tahap. Tahap pertama direncanakan pada Januari, dilanjutkan tahap selanjutnya sepanjang 2021. Pemerintah membagi penerima prioritas ke dalam enam kelompok.</p>",
+   "question": "Jika orang-orang yang kontak erat dengan pasien COVID-19 sudah selesai diberi vaksin, kelompok yang akan divaksin berikutnya adalah …",
+   "options": [
+    "petugas pelayanan publik",
+    "tenaga pendidik",
+    "masyarakat umum",
+    "Aparatur Sipil Negara (ASN)"
+   ],
+   "answer": 0,
+   "explain": "Kelompok kedua adalah kontak erat; kelompok ketiga petugas pelayanan publik."
+  },
+  {
+   "n": 13,
+   "type": "table",
+   "stimulus": "<p>Berbagai produk makanan instan dan sajian restoran sering kali membuat kita terbuai. Bagaimanapun, bahan makanan segar lebih sehat. Bahan makanan segar tidak melewati proses rantai olahan yang panjang serta sistem pengawetan yang memungkinkan terjadinya pengurangan nutrisi yang terkandung. Sebuah studi menguji 20 orang untuk memakan hanya makanan berbahan segar selama 3 hari. Hasilnya, urine mereka mengandung 2/3 BPA dan 55% DEHP lebih rendah. BPA dan DEHP adalah bahan kimia yang bisa menyebabkan risiko kanker. Keduanya biasanya terkandung dalam wadah plastik yang sering digunakan oleh produk makanan instan.</p><p>Kita dapat memulai hidup sehat dengan mengganti apa yang disajikan di piring kita, yaitu dengan memilih bahan makanan segar untuk makanan sehari-hari untuk hidup lebih lama, lebih sehat, dan lebih baik. Bagaimana dengan Anda?</p><p>Apa lagi keuntungan makan makanan berbahan segar? Simak infografik berikut ini.</p><a href=\"soal/qr-literasi/makanan-segar.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/makanan-segar.png\" alt=\"Keuntungan makanan berbahan segar\" loading=\"lazy\"></a>",
+   "question": "Tandai Benar jika pernyataan sesuai dengan isi teks, Salah jika tidak sesuai.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Seseorang yang mengonsumsi makanan berbahan segar lebih aman terhadap risiko kanker.",
+     "a": 0
+    },
+    {
+     "t": "Proses pengawetan makanan instan yang benar tidak dapat mengurangi nutrisi di dalamnya.",
+     "a": 1
+    },
+    {
+     "t": "Bahan kimia penyebab kanker sering terdapat dalam wadah plastik produk makanan instan.",
+     "a": 0
+    },
+    {
+     "t": "Kebiasaan mengonsumsi produk makanan instan dan sajian restoran dapat menyebabkan kanker.",
+     "a": 0
+    }
+   ],
+   "explain": "Teks menyatakan pengawetan memungkinkan berkurangnya nutrisi; tiga pernyataan lain didukung teks."
+  },
+  {
+   "n": 14,
+   "type": "pg",
+   "stimulus": "<p><b>Lembar Kerja Siswa Berbasis Video</b></p><p>COVID-19 adalah penyakit menular yang disebabkan oleh jenis coronavirus baru yang sebelumnya tidak dikenal dan pertama kali terjadi wabah di Wuhan, Tiongkok pada bulan Desember 2019. Semenjak masuknya wabah COVID-19 ke Indonesia, pemerintah mengeluarkan kebijakan agar masyarakat membatasi diri untuk tidak keluar rumah atau berinteraksi dengan banyak orang sebagai langkah pencegahan penyebaran virus.</p><p>Banyak masyarakat yang mengalami dampak dari kebijakan tersebut, salah satunya adalah orang-orang di dunia pendidikan. Menanggapi kebijakan pemerintah, Menteri Pendidikan dan Kebudayaan, Nadiem Makarim mengeluarkan Surat Edaran Nomor 4 Tahun 2020 tentang Pelaksanaan Kebijakan Pendidikan dalam Masa Darurat Penyebaran COVID-19. Salah satu kebijakannya yaitu pemberlakuan pembelajaran jarak jauh untuk memberikan pengalaman belajar yang bermakna bagi peserta didik.</p><p>Hal ini tentu menjadi tugas baru bagi seluruh lembaga pendidikan dan tenaga pendidik yang belum ada persiapan sebelumnya. Beberapa pendidik dituntut untuk merancang sebuah pembelajaran bermakna dengan memanfaatkan teknologi informasi agar pembelajaran tetap berjalan dengan efektif tanpa bertatap muka secara langsung. Salah satu inisiatif yang dilakukan penulis adalah membuat lembar kerja siswa (LKS) berbasis video yang dibuat dengan menyesuaikan teknologi informasi yang ada.</p><p>Bagaimana bentuk dari LKS berbasis video itu? LKS berbasis video ini dibuat menggunakan bantuan aplikasi Sparkol Videoscribe yang mampu menggabungkan animasi, gambar, tulisan, dan suara menjadi video. Sebagai langkah awal, penulis langsung mengujicobakan media pembelajaran ini pada materi fungsi kelas 10 SMA. Kompetensi inti, dasar, dan indikator pencapaiannya pun telah tercantum di LKS berbasis video tersebut, lengkap dengan berbagai kegiatan yang mengonstruksi pengetahuan siswa.</p><p>Setelah menyusun LKS ke dalam bentuk video, LKS diunggah ke salah satu media sosial yang mudah untuk diakses, yaitu YouTube. Jawaban dari setiap kegiatan di LKS kemudian diunggah ke Google Form yang sudah disiapkan oleh penulis. Selain praktis, Google Form memudahkan guru untuk mengarsipkan dan mengoreksi jawaban siswa. Penulis kemudian mengimplementasikan media pembelajaran ini terhadap beberapa siswa kelas X sebagai subjek.</p><p>Hasilnya, seluruh subjek mengakui bahwa pengemasan LKS berbasis video ini menarik untuk ditonton dan memudahkan mereka dalam menguasai materi. LKS berbasis video ini juga dikatakan cocok dan efektif digunakan untuk pembelajaran jarak jauh dalam menghadapi wabah COVID-19. Bahkan, seluruh subjek menyatakan bahwa pembelajaran ini dapat dijadikan usulan agar digunakan oleh guru dan sekolah mereka masing-masing. Namun, masih terdapat kekurangan yang menjadi kritik dari beberapa subjek, yaitu durasi pemberian materi yang terlalu cepat. Kekurangan itu tentu dapat diperbaiki dengan mengatur ulang durasi saat penyusunan video.</p>",
+   "question": "Alasan LKS berbasis video ini dibuat menggunakan bantuan aplikasi Sparkol Videoscribe adalah …",
+   "options": [
+    "aplikasi tersebut mudah dipelajari",
+    "aplikasi bebas atau tidak berbayar",
+    "mampu membuat konten yang atraktif",
+    "mudah menggabungkan animasi, gambar, tulisan, dan suara menjadi video"
+   ],
+   "answer": 3,
+   "explain": "Disebut di paragraf tentang bentuk LKS."
+  },
+  {
+   "n": 15,
+   "type": "pg",
+   "stimulus": "<p><b>Lembar Kerja Siswa Berbasis Video</b></p><p>COVID-19 adalah penyakit menular yang disebabkan oleh jenis coronavirus baru yang sebelumnya tidak dikenal dan pertama kali terjadi wabah di Wuhan, Tiongkok pada bulan Desember 2019. Semenjak masuknya wabah COVID-19 ke Indonesia, pemerintah mengeluarkan kebijakan agar masyarakat membatasi diri untuk tidak keluar rumah atau berinteraksi dengan banyak orang sebagai langkah pencegahan penyebaran virus.</p><p>Banyak masyarakat yang mengalami dampak dari kebijakan tersebut, salah satunya adalah orang-orang di dunia pendidikan. Menanggapi kebijakan pemerintah, Menteri Pendidikan dan Kebudayaan, Nadiem Makarim mengeluarkan Surat Edaran Nomor 4 Tahun 2020 tentang Pelaksanaan Kebijakan Pendidikan dalam Masa Darurat Penyebaran COVID-19. Salah satu kebijakannya yaitu pemberlakuan pembelajaran jarak jauh untuk memberikan pengalaman belajar yang bermakna bagi peserta didik.</p><p>Hal ini tentu menjadi tugas baru bagi seluruh lembaga pendidikan dan tenaga pendidik yang belum ada persiapan sebelumnya. Beberapa pendidik dituntut untuk merancang sebuah pembelajaran bermakna dengan memanfaatkan teknologi informasi agar pembelajaran tetap berjalan dengan efektif tanpa bertatap muka secara langsung. Salah satu inisiatif yang dilakukan penulis adalah membuat lembar kerja siswa (LKS) berbasis video yang dibuat dengan menyesuaikan teknologi informasi yang ada.</p><p>Bagaimana bentuk dari LKS berbasis video itu? LKS berbasis video ini dibuat menggunakan bantuan aplikasi Sparkol Videoscribe yang mampu menggabungkan animasi, gambar, tulisan, dan suara menjadi video. Sebagai langkah awal, penulis langsung mengujicobakan media pembelajaran ini pada materi fungsi kelas 10 SMA. Kompetensi inti, dasar, dan indikator pencapaiannya pun telah tercantum di LKS berbasis video tersebut, lengkap dengan berbagai kegiatan yang mengonstruksi pengetahuan siswa.</p><p>Setelah menyusun LKS ke dalam bentuk video, LKS diunggah ke salah satu media sosial yang mudah untuk diakses, yaitu YouTube. Jawaban dari setiap kegiatan di LKS kemudian diunggah ke Google Form yang sudah disiapkan oleh penulis. Selain praktis, Google Form memudahkan guru untuk mengarsipkan dan mengoreksi jawaban siswa. Penulis kemudian mengimplementasikan media pembelajaran ini terhadap beberapa siswa kelas X sebagai subjek.</p><p>Hasilnya, seluruh subjek mengakui bahwa pengemasan LKS berbasis video ini menarik untuk ditonton dan memudahkan mereka dalam menguasai materi. LKS berbasis video ini juga dikatakan cocok dan efektif digunakan untuk pembelajaran jarak jauh dalam menghadapi wabah COVID-19. Bahkan, seluruh subjek menyatakan bahwa pembelajaran ini dapat dijadikan usulan agar digunakan oleh guru dan sekolah mereka masing-masing. Namun, masih terdapat kekurangan yang menjadi kritik dari beberapa subjek, yaitu durasi pemberian materi yang terlalu cepat. Kekurangan itu tentu dapat diperbaiki dengan mengatur ulang durasi saat penyusunan video.</p>",
+   "question": "Apa yang mendorong guru berinovasi menggunakan LKS berbasis video tersebut?",
+   "options": [
+    "Pemanfaatan teknologi informasi dalam pembelajaran jarak jauh",
+    "Kurangnya minat belajar siswa ketika pembelajaran jarak jauh",
+    "Guru harus kreatif dalam pembelajaran jarak jauh",
+    "Pemberlakuan pembelajaran jarak jauh oleh Menteri Pendidikan dan Kebudayaan, Nadiem Makarim"
+   ],
+   "answer": 0,
+   "explain": "Pendidik dituntut memanfaatkan teknologi informasi agar pembelajaran tetap efektif."
+  },
+  {
+   "n": 16,
+   "type": "pg",
+   "stimulus": "<p><b>Lembar Kerja Siswa Berbasis Video</b></p><p>COVID-19 adalah penyakit menular yang disebabkan oleh jenis coronavirus baru yang sebelumnya tidak dikenal dan pertama kali terjadi wabah di Wuhan, Tiongkok pada bulan Desember 2019. Semenjak masuknya wabah COVID-19 ke Indonesia, pemerintah mengeluarkan kebijakan agar masyarakat membatasi diri untuk tidak keluar rumah atau berinteraksi dengan banyak orang sebagai langkah pencegahan penyebaran virus.</p><p>Banyak masyarakat yang mengalami dampak dari kebijakan tersebut, salah satunya adalah orang-orang di dunia pendidikan. Menanggapi kebijakan pemerintah, Menteri Pendidikan dan Kebudayaan, Nadiem Makarim mengeluarkan Surat Edaran Nomor 4 Tahun 2020 tentang Pelaksanaan Kebijakan Pendidikan dalam Masa Darurat Penyebaran COVID-19. Salah satu kebijakannya yaitu pemberlakuan pembelajaran jarak jauh untuk memberikan pengalaman belajar yang bermakna bagi peserta didik.</p><p>Hal ini tentu menjadi tugas baru bagi seluruh lembaga pendidikan dan tenaga pendidik yang belum ada persiapan sebelumnya. Beberapa pendidik dituntut untuk merancang sebuah pembelajaran bermakna dengan memanfaatkan teknologi informasi agar pembelajaran tetap berjalan dengan efektif tanpa bertatap muka secara langsung. Salah satu inisiatif yang dilakukan penulis adalah membuat lembar kerja siswa (LKS) berbasis video yang dibuat dengan menyesuaikan teknologi informasi yang ada.</p><p>Bagaimana bentuk dari LKS berbasis video itu? LKS berbasis video ini dibuat menggunakan bantuan aplikasi Sparkol Videoscribe yang mampu menggabungkan animasi, gambar, tulisan, dan suara menjadi video. Sebagai langkah awal, penulis langsung mengujicobakan media pembelajaran ini pada materi fungsi kelas 10 SMA. Kompetensi inti, dasar, dan indikator pencapaiannya pun telah tercantum di LKS berbasis video tersebut, lengkap dengan berbagai kegiatan yang mengonstruksi pengetahuan siswa.</p><p>Setelah menyusun LKS ke dalam bentuk video, LKS diunggah ke salah satu media sosial yang mudah untuk diakses, yaitu YouTube. Jawaban dari setiap kegiatan di LKS kemudian diunggah ke Google Form yang sudah disiapkan oleh penulis. Selain praktis, Google Form memudahkan guru untuk mengarsipkan dan mengoreksi jawaban siswa. Penulis kemudian mengimplementasikan media pembelajaran ini terhadap beberapa siswa kelas X sebagai subjek.</p><p>Hasilnya, seluruh subjek mengakui bahwa pengemasan LKS berbasis video ini menarik untuk ditonton dan memudahkan mereka dalam menguasai materi. LKS berbasis video ini juga dikatakan cocok dan efektif digunakan untuk pembelajaran jarak jauh dalam menghadapi wabah COVID-19. Bahkan, seluruh subjek menyatakan bahwa pembelajaran ini dapat dijadikan usulan agar digunakan oleh guru dan sekolah mereka masing-masing. Namun, masih terdapat kekurangan yang menjadi kritik dari beberapa subjek, yaitu durasi pemberian materi yang terlalu cepat. Kekurangan itu tentu dapat diperbaiki dengan mengatur ulang durasi saat penyusunan video.</p>",
+   "question": "Apa yang menjadi kekurangan uji coba LKS berbasis video tersebut?",
+   "options": [
+    "Durasi pemberian materi yang terlalu cepat.",
+    "Pengaturan durasi pembuatan video",
+    "Susah diakses untuk diunduh ke gawai atau laptop",
+    "Animasinya kurang interaktif"
+   ],
+   "answer": 0,
+   "explain": "Disebut di paragraf terakhir."
+  },
+  {
+   "n": 17,
+   "type": "pg",
+   "stimulus": "<p><b>Lembar Kerja Siswa Berbasis Video</b></p><p>COVID-19 adalah penyakit menular yang disebabkan oleh jenis coronavirus baru yang sebelumnya tidak dikenal dan pertama kali terjadi wabah di Wuhan, Tiongkok pada bulan Desember 2019. Semenjak masuknya wabah COVID-19 ke Indonesia, pemerintah mengeluarkan kebijakan agar masyarakat membatasi diri untuk tidak keluar rumah atau berinteraksi dengan banyak orang sebagai langkah pencegahan penyebaran virus.</p><p>Banyak masyarakat yang mengalami dampak dari kebijakan tersebut, salah satunya adalah orang-orang di dunia pendidikan. Menanggapi kebijakan pemerintah, Menteri Pendidikan dan Kebudayaan, Nadiem Makarim mengeluarkan Surat Edaran Nomor 4 Tahun 2020 tentang Pelaksanaan Kebijakan Pendidikan dalam Masa Darurat Penyebaran COVID-19. Salah satu kebijakannya yaitu pemberlakuan pembelajaran jarak jauh untuk memberikan pengalaman belajar yang bermakna bagi peserta didik.</p><p>Hal ini tentu menjadi tugas baru bagi seluruh lembaga pendidikan dan tenaga pendidik yang belum ada persiapan sebelumnya. Beberapa pendidik dituntut untuk merancang sebuah pembelajaran bermakna dengan memanfaatkan teknologi informasi agar pembelajaran tetap berjalan dengan efektif tanpa bertatap muka secara langsung. Salah satu inisiatif yang dilakukan penulis adalah membuat lembar kerja siswa (LKS) berbasis video yang dibuat dengan menyesuaikan teknologi informasi yang ada.</p><p>Bagaimana bentuk dari LKS berbasis video itu? LKS berbasis video ini dibuat menggunakan bantuan aplikasi Sparkol Videoscribe yang mampu menggabungkan animasi, gambar, tulisan, dan suara menjadi video. Sebagai langkah awal, penulis langsung mengujicobakan media pembelajaran ini pada materi fungsi kelas 10 SMA. Kompetensi inti, dasar, dan indikator pencapaiannya pun telah tercantum di LKS berbasis video tersebut, lengkap dengan berbagai kegiatan yang mengonstruksi pengetahuan siswa.</p><p>Setelah menyusun LKS ke dalam bentuk video, LKS diunggah ke salah satu media sosial yang mudah untuk diakses, yaitu YouTube. Jawaban dari setiap kegiatan di LKS kemudian diunggah ke Google Form yang sudah disiapkan oleh penulis. Selain praktis, Google Form memudahkan guru untuk mengarsipkan dan mengoreksi jawaban siswa. Penulis kemudian mengimplementasikan media pembelajaran ini terhadap beberapa siswa kelas X sebagai subjek.</p><p>Hasilnya, seluruh subjek mengakui bahwa pengemasan LKS berbasis video ini menarik untuk ditonton dan memudahkan mereka dalam menguasai materi. LKS berbasis video ini juga dikatakan cocok dan efektif digunakan untuk pembelajaran jarak jauh dalam menghadapi wabah COVID-19. Bahkan, seluruh subjek menyatakan bahwa pembelajaran ini dapat dijadikan usulan agar digunakan oleh guru dan sekolah mereka masing-masing. Namun, masih terdapat kekurangan yang menjadi kritik dari beberapa subjek, yaitu durasi pemberian materi yang terlalu cepat. Kekurangan itu tentu dapat diperbaiki dengan mengatur ulang durasi saat penyusunan video.</p>",
+   "question": "“LKS berbasis video ini juga dikatakan cocok dan efektif digunakan untuk pembelajaran jarak jauh.” Agar lebih meyakinkan guru lain, apa yang perlu ditambahkan penulis?",
+   "options": [
+    "Bukti keefektifan LKS berbasis video dalam pembelajaran jarak jauh dalam infografik",
+    "Data pembelajaran jarak jauh di era pandemi COVID-19",
+    "Sistem pembelajaran jarak jauh yang digunakan",
+    "Media lain yang digunakan dalam pembelajaran jarak jauh"
+   ],
+   "answer": 0,
+   "explain": "Klaim “efektif” perlu didukung bukti keefektifan."
+  },
+  {
+   "n": 18,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-literasi/bencana.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/bencana.png\" alt=\"Infografik Bencana Indonesia 2020\" loading=\"lazy\"></a>",
+   "question": "Pendapat yang tepat mengenai kualitas data pada infografik tersebut adalah …",
+   "options": [
+    "Informasi tersebut tersaji secara lengkap.",
+    "Relevansi informasi dipertanyakan sebagai sumber di tahun 2020.",
+    "Penjelasan dari BNPB tentang total bencana di Indonesia sepanjang tahun 2020 sebanyak 1.557.",
+    "Data yang tepat disajikan untuk memperlihatkan dampak bencana alam, kerusakan, dan bencana nonalam COVID-19 periode 1 Januari–1 Juli 2020."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "1.557 adalah data sampai 1 Juli, bukan sepanjang tahun 2020."
+  },
+  {
+   "n": 19,
+   "type": "table",
+   "stimulus": "<p><b>Menumbuhkan Kecerdasan Literasi dalam Keluarga sejak Dini</b></p><p>Di era majunya teknologi digital dan akses internet yang makin meluas, arus informasi tidak dapat lagi dibendung. Banyak orang yang kewalahan membedakan informasi atau berita yang benar dan yang hoaks. Lebih memprihatinkan lagi, banyak orang terpapar dan teperdaya oleh informasi atau berita yang menyesatkan.</p><p>Persekusi, fitnah, hingga ancaman persatuan dan kesatuan bangsa menjadi dampak buruk dari kegagalan menyaring informasi atau berita tersebut. Intinya, penyebaran informasi atau berita hoaks telah menimbulkan berbagai keresahan di tengah-tengah masyarakat.</p><p>Bisa Anda bayangkan, berdasarkan data yang dirilis oleh Kementerian Komunikasi dan</p><p>Informasi (kominfo) pada bulan Maret 2019 lalu, ada 771 hoaks yang telah diidentifikasi sepanjang Agustus 2018 hingga Februari 2019. Dari sejumlah hoaks tersebut, ada sebanyak 181 konten terkait isu politik, menyusul isu kesehatan sebanyak 126, isu pemerintahan sebanyak 119, fitnah terhadap individu tertentu sebanyak 110, isu terkait kejahatan 59, isu tentang agama 50, isu internasional 21, isu penipuan dan perdagangan masing-masing 19 konten, dan isu pendidikan sebanyak 3 konten.</p><p>Mengerikan, bukan? Hoaks itu pun terus berkembang menjelang pemilu dan pascapemilu. Bahkan hingga saat ini, tidak ada hentinya informasi atau berita hoaks yang bertebaran di media sosial yang kita gunakan setiap hari.</p><p>Sesungguhnya ini tanggung jawab siapa?</p><p>Tentu tanggung jawab kita bersama. Bukan semata pemerintah yang harus proaktif dalam menangkalnya dengan berbagai regulasi dan penindakan. Peran masyarakat pun tidak kalah penting. Masyarakat harus membangun sikap kritis dan selektif terhadap informasi atau berita.</p><p>Kecerdasan literasi adalah salah satu sarana yang dapat digunakan untuk membangun sikap kritis dan selektif tersebut. Dengan kecerdasan itu, diharapkan setiap orang dapat menjadi lebih skeptis, tidak mudah percaya tanpa pembuktian, tidak mudah “sharing” informasi atau berita di media sosial tanpa menyaringnya terlebih dahulu.</p><p>Kira-kira bagaimanakah cara yang efektif membangun kecerdasan literasi tersebut?</p><p>Sejatinya, sikap demikian harus mulai ditumbuhkan di tengah-tengah keluarga. Artinya, keluarga harus menjadi garda terdepan untuk membuat anggota keluarga menjadi orang yang peduli dan melek literasi. Keluarga harus hadir di tengah maraknya hoaks akibat kemajuan teknologi digital serta makin luasnya akses internet. Kita tidak perlu menyalahkan dan menyesali kemajuan teknologi digital dan makin maraknya akses internet. Teknologi tentu sangat berguna jika dimanfaatkan demi kemajuan dan kebaikan. Ibarat pisau dapur, bisa saja digunakan untuk melukai orang atau mengiris bawang.</p><p>Tergantung motif dan pilihan penggunanya. Begitu pula dengan teknologi digital dan kemudahan akses internet, yang ternyata dapat berdampak buruk bagi yang tidak memiliki prinsip dan pemahaman yang baik akan keberadaannya. Padahal, kehadirannya seharusnya menjadi sesuatu yang dapat menguntungkan.</p><p>Keluarga berperan sebagai tempat terjadinya sosialisasi primer, tempat seorang anak pertama kali mendapatkan pendidikan, nilai dan norma, serta kebiasaan-kebiasaan baik. Oleh karena itu, ketika anak akan terjun di dunia masyarakat, ia siap mengambil keputusan dan tindakan yang tepat. Sebab melalui didikan dalam keluarga, setidaknya seorang anak tahu hal yang baik, benar, dan berguna bagi dirinya sendiri maupun yang bermanfaat bagi sesama.</p><p>Sesungguhnya, dalam hal ini ada banyak nilai-nilai yang perlu ditanamkan kepada anak di dalam keluarga. Pertama, dalam diri anak harus ditanamkan prinsip yang kuat, bahwa berbohong, fitnah, dan memutarbalikkan fakta adalah bentuk penyimpangan yang serius. Untuk itu, perlu didikan dan pembiasaan yang benar sedini mungkin untuk menolak dan merasakan tidak nyaman ketika melakukan tindakan penyimpangan yang demikian.</p><p>Menurut hemat penulis, menanamkan budaya literasi dalam keluarga tentu bukan perkara mudah. Mengapa? Pada dasarnya anak adalah sosok yang meniru atau mudah dipengaruhi oleh lingkungannya. Dengan demikian, orang tua harus hadir untuk memberikan panutan. Orang tua harus menjadi seorang yang rajin membaca. Demikian pula dengan suasana rumah yang harus dikondisikan menjadi rumah yang bersahabat dengan dunia baca.</p><p>Kedua, menanamkan semangat menghargai setiap orang yang ada di sekitarnya, serta sikap toleransi dan menerima keberadaan (baik kelebihan maupun kekurangan) orang lain. Dengan demikian, seorang anak tidak mudah untuk menghina ataupun menjelek-jelekkan orang lain.</p><p>Ketiga, dalam keluarga harus ditumbuhkan sikap kritis dan selektif, seperti yang sudah disampaikan terdahulu. Seorang anak harus diajarkan sikap skeptis sebagai dasar dari ilmu pengetahuan agar tidak mudah percaya tanpa adanya bukti. Dalam rangka menumbuhkan sikap skeptis, keluarga harus terbiasa dengan budaya literasi.</p><p>Bagaimana cara agar anak senang membaca dan mencintai pengetahuan. Apalagi di era sekarang, tantangan orang tua pun semakin berat. Materi bacaan bukan lagi hanya ada di dalam buku cetak. Saat ini orang-orang sudah lebih mudah memperoleh buku digital. Permasalahannya, bagaimana orang tua dapat memantau kalau seorang anak benar-benar sedang membaca buku digital di gawainya? Kalaupun anak membaca buku digital, betapa besarnya godaan untuk dapat berkonsentrasi membaca buku digital pada sebuah gawai.</p><p>Intinya, tetaplah pada pola pendampingan dan pola asuh yang baik dan benar. Tingkatkan diskusi dari hati ke hati tentang setiap bahan bacaan yang telah disepakati. Dengan begitu, kegiatan membaca akan jauh lebih baik dan terkontrol.</p><p>Orang tua pun harus terus beradaptasi dengan kebutuhan anak. Setidaknya, orang tua belajar mengikuti perkembangan literasi. Dengan demikian, dalam setiap tindak tanduk literasi yang dihadapi seorang anak tetap terpantau dan pada koridor yang benar.</p><p>Akhir kata, mari kita menumbuhkan kecerdasan berliterasi di tengah-tengah keluarga. Lakukan sejak dini sehingga ketika anak terjun ke lingkungan masyarakat, ia tetap memiliki prinsip dan pegangan. Anak pun terhindar dari berbagai hoaks yang berkembang di media sosial. Salam literasi.</p><p>Sumber: https://www.viva.co.id/vstory/lainnya-vstory/1179614 -menumbuhkan-kecerdasan-literasi-dalam-keluarga-sejak-dini</p><p><b>Alasan:</b><br>A. Ilustrasi menggambarkan kegiatan membaca buku sebagai salah satu kegiatan berliterasi.<br>B. Ilustrasi seharusnya menggambarkan anak yang bermain game di gawai, bukan membaca buku.<br>C. Ilustrasi menggambarkan anak memilih buku cetak, padahal isi teks menjelaskan literasi digital.</p>",
+   "question": "Adakah kesesuaian antara ilustrasi (anak memilih buku cetak) dengan isi teks? Pilih alasan untuk tiap penilaian.",
+   "cols": [
+    "A",
+    "B",
+    "C"
+   ],
+   "rows": [
+    {
+     "t": "Ilustrasi kurang bersesuaian dengan isi teks.",
+     "a": 2
+    },
+    {
+     "t": "Ilustrasi sudah sesuai isi teks.",
+     "a": 0
+    }
+   ],
+   "explain": "Kurang sesuai → C. Sudah sesuai → A."
+  },
+  {
+   "n": 20,
+   "type": "table",
+   "stimulus": "<p><b>Pentingnya Peran Orang Tua dalam Mendampingi Anak Belajar di Rumah</b></p><a href=\"soal/qr-literasi/5-tips.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-literasi/5-tips.png\" alt=\"5 tips mendampingi anak belajar jarak jauh\" loading=\"lazy\"></a><p>Era adaptasi kebiasaan normal seperti saat ini banyak membawa perubahan termasuk dalam hal pendidikan. Untuk memprioritaskan kesehatan dan keselamatan siswa, pendidik, tenaga kependidikan, keluarga, dan masyarakat, pemerintah dalam hal ini Kementerian Pendidikan dan Kebudayaan, Kementerian Agama, Kementerian Kesehatan, dan Kementerian Dalam Negeri mengeluarkan Surat Keputusan Bersama tanggal 15 Juni 2020 lalu mengenai pembelajaran di tahun ajaran 2020/2021 di masa pandemi, yang salah satunya mengatur pembatasan pembelajaran tatap muka.</p><p>“Saya ingin sampaikan tentu antara daerah tertentu dengan daerah yang lain perlakuan untuk memperhatikan pendidikan anak-anak itu tidak sama. Perlakuan untuk proses pembelajaran itu tidak sama. Di tengah kita sudah beberapa bulan harus menjalankan pendidikan pembelajaran melalui online saja,” papar Widodo Muktiyo, Direktur Jenderal Informasi dan Komunikasi Publik, dalam webinar bertajuk ‘Peran Keluarga dan Masyarakat untuk Mewujudkan Indonesia Layak Anak di Era Adaptasi Kebiasaan Baru’.</p><p>“Ini menjadi bagian tantangan semua pemimpin di daerah atau di pusat untuk menjalankan kecermatan memilih kebijakan terhadap pembelajaran ini,” tambahnya. Kondisi ini tentunya mengharuskan para orang tua dan keluarga untuk menyesuaikan cara pengasuhan anak terutama dalam proses belajar. Tidak semua keluarga siap dalam menerapkan kegiatan belajar dari rumah. Banyak tantangan yang harus dihadapi orang tua dan keluarga di era adaptasi kebiasaan baru ini, seperti perubahan rutinitas yang signifikan, kesulitan interaksi, kesulitan psikososial dan ekonomi, manajemen emosi dan energi, ketidakpastian masa depan, serta adaptasi terhadap teknologi.</p><p>Peran aktif orang tua dan keluarga dalam pendidikan dan pengasuhan anak, terlebih di masa pandemi sangatlah penting, apalagi saat ini</p><p>peran guru dan institusi pendidikan lebih terbatas ruang geraknya.</p><p>“Kita harus pandai memerankan fungsi orang tua, khususnya bapak dan ibu yang sekarang ini banyak di rumah. Termasuk bagaimana mendampingi anak-anak kita ini yang istilahnya literasi digital,” kata Widodo Muktiyo.</p><p>Deputi Bidang Tumbuh Kembang Anak, KemenPPPA Lenny N. Rosalin yang juga menjadi narasumber di webinar yang sama menambahkan perlunya orang tua dalam mendampingi anak saat menggunakan internet mengingat ada dampak buruk dari perkembangan teknologi dan informasi.</p><p>“Orang tua perlu mendampingi anak dan anak harus kita buka literasinya terkait dengan pentingnya informasi yang harus dia saring,” terangnya.</p><p>Berdasarkan survei dari Forum Anak Nasional pada akhir Maret 2020 yang melibatkan ratusan anak di seluruh Indonesia, hampir 60% anak merasa tidak terlalu senang saat harus menjalani proses belajar dari rumah.</p><p>Pada kesempatan yang sama, Seto Mulyadi selaku Ketua Umum Lembaga Perlindungan Anak menjelaskan, memasuki era adaptasi kebiasaan baru, diperlukan iklim yang positif di rumah dan kesehatan mental keluarga yang terjaga. Pendidikan dan pengasuhan anak harus terus dijamin tanpa mengesampingkan kebahagiaan keluarga.</p><p>“Penting untuk orang tua menerapkan prinsip pengasuhan yang selalu dikaitkan dengan kasih sayang, kekuatan cinta, lalu adanya keteladanan, menjalin komunikasi yang akrab dan efektif, jangan lupa memberikan apresiasi rasa bangga terhadap anak dan bimbingan yang terus-menerus,” jelas pria yang akrab disapa Kak Seto ini.</p><p>Sumber: https://www.liputan6.com/lifestyle/read/4325568/</p>",
+   "question": "Penilaian informasi yang tepat untuk pembaca yang akan mendampingi anaknya dalam pembelajaran jarak jauh adalah …",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Pembaca mendapatkan informasi yang bermanfaat sebagai bekal mendampingi anaknya.",
+     "a": 0
+    },
+    {
+     "t": "Pembaca kurang mendapatkan informasi tentang pemanfaatan situs pendidikan resmi.",
+     "a": 1
+    },
+    {
+     "t": "Informasi tersebut bermanfaat bagi yang selalu kesulitan mendampingi anaknya.",
+     "a": 0
+    }
+   ],
+   "explain": "Pemanfaatan situs pendidikan resmi sudah ada di tips ke-4."
+  },
+  {
+   "n": 21,
+   "type": "multi",
+   "stimulus": "<p><b>Meningkatkan Literasi pada Anak</b></p><p>Sebelum melompat ke cara-cara meningkatkan literasi anak, mari kita kembali pada pemahaman tentang literasi. Menurut World Economic Forum, literasi ialah proses yang melibatkan pembentukan makna pada materi-materi yang digunakan manusia untuk berkomunikasi. Materi-materi tersebut bisa berbentuk visual, tertulis, lisan, nyanyian, atau gambar. Definisinya bermacam-macam tergantung pada budaya, nilai personal, maupun teori tertentu.</p><p>The Melbourne Institute of Applied Economic and Social Research menemukan bahwa kebiasaan membaca harian pada anak-anak dapat mengembangkan hasil pembelajaran di sekolah, terlepas dari latar belakang keluarga dan lingkungan di rumah.</p><p>Hasil program PISA dari Organisasi Kerja Sama dan Pembangunan Ekonomi (OECD) juga mengindikasikan bahwa terdapat korelasi kuat antara orang tua yang memberikan cerita-cerita dan kebiasaan membaca pada anak di usia dini dan kemampuan membaca anak di usia 15.</p><p>Lalu, bagaimana caranya meningkatkan literasi anak? Terdapat beberapa hal praktis yang dapat dilakukan orang tua untuk mendorong tingkat literasi dan pembelajaran yang lebih tinggi pada anak-anak.</p><p>1. Jangan menunggu. Bacalah apa yang Anda bisa dengan nyaring sehingga anak dapat mendengarnya. Anak-anak menjadi terbiasa dengan suara Anda dan nada bahasa yang Anda gunakan saat pendengaran mereka sedang berkembang.</p><p>2. Berbagi cerita saat makan bersama. Berilah pertanyaan seperti: “Hari ini apa saja yang kamu lakukan?” Atau berilah pertanyaan yang merangsang anak untuk mengidentifikasi karakter, masalah, dan penyelesaian, seperti “Mengapa banyak semut di antara remah-remah roti?” Halhal kecil semacam itu dapat membuatnya berpikir, bertanya, dan mencari jawaban.</p><p>Selain itu, cerita lisan juga merupakan jembatan sebelum ia memulai cerita tertulis nantinya.</p><p>3. Rekam atau tulis cerita-cerita anak Anda di ponsel. Ubahlah cerita tersebut menjadi buku, animasi, atau slide show (dengan aplikasi). Anak-anak akan melihat bahwa cerita lisan mereka terdokumentasi. Ceritacerita ini nantinya bisa ditinjau lagi untuk memperkuat pembelajaran kata-kata, struktur cerita, maupun tata bahasa.</p><p>4. Bercerita tentang pengalaman mereka. Misalnya, mintalah mereka untuk mendeskripsikan hal yang telah mereka selesaikan, lihat, baca, atau dengar. Riset menunjukkan, bahasa lisan anak-anak mendukung pengembangan literasinya, begitu juga sebaliknya.</p><p>5. Bimbing anak melalui permainan literasi. Misalnya, permainan susun balok alfabet, permainan menghitung, permainan membaca, permainan mewarnai, atau bahkan eksperimen sains sederhana. Kini kita dapat dengan mudah menemukan referensi permainan yang mengasyikkan dan mengedukasi di internet.</p><p>6. Buku, buku, dan buku. Untuk bayi dan balita, mulailah dengan buku tentang mengenal bagian-bagian tubuh sederhana, binatang-binatang, buku cerita dongeng, dan hal-hal yang paling dekat dengannya yang mengundang interaktivitas si bayi (misalnya, kenalkan bayi pada dot susu, pada makanan nya, dan lain-lain). Jika dirasa sudah mahir, lanjutkan ke buku-buku yang meningkatkan level pengetahuannya. Sambil membacakan buku cerita, orang tua dapat bertanya, “Setelah ini kancil pergi ke mana ya?” Hal ini dapat merangsang rasa penasaran anak.</p><p>7. Berbicara tentang kata. Buatlah kata-kata itu selogis dan serasional mungkin kepada anak. Contohnya, ketika menyebut kata meja, tunjukkanlah wujud meja itu. Ketika menyebut bunyi ayam, tunjukkanlah suara ayam. Dengan begitu, si anak akan mengenal banyak kata-kata dan meningkatkan pemahamannya pada konteks kata-kata yang digunakan pada suatu topik.</p><p>8. Libatkan anak-anak di aktivitas Anda yang menggunakan kemampuan literasi. Misalnya, ketika Anda memiliki daftar belanjaan, ajaklah anak Anda untuk ikut membuat daftar belanjaan dan mengajaknya ke pasar. Jelaskan apa yang Anda lakukan dan ajaklah anak untuk ikut berpartisipasi. Misalnya, saat sedang membeli buah mangga. Buatlah ia turut berinteraksi dengan penjual. Ini merupakan cara seru untuk meningkatkan literasi anak.</p><p>9. Ajaklah ia ke perpustakaan daerah atau taman bacaan masyarakat (TBM) yang ada di daerah sekitar Anda. Hingga kini, terdapat banyak sekali TBM yang ada di Indonesia. Mereka memiliki banyak program untuk anak dengan pembelajaran yang mengasyikkan. Anda bisa mengunjungi tautan berikut https://literasinusantara.com/ community untuk melihat daftar TBM yang bekerja sama dengan Literasi Nusantara atau dapat menanyakan langsung pada akun Instagram @literasinusantara. Anda dapat berdiskusi dengan para pengelola dan relawan TBM mengenai rekomendasi buku anak, proses belajar mengajar, dan lain-lain.</p>",
+   "question": "Penilaian PISA terhadap literasi membaca di Indonesia sangat rendah, padahal perpustakaan sudah tersedia hingga pelosok desa. Berdasarkan teks, apa yang dapat kamu lakukan secara langsung untuk meningkatkan literasi membaca?",
+   "options": [
+    "Mengunjungi taman bacaan atau perpustakaan daerah untuk membaca buku beragam dan bergabung dengan komunitas membaca daring.",
+    "Membuat taman bacaan masyarakat di wilayah sekitarmu.",
+    "Memberikan motivasi membaca kepada anak-anak seusiamu.",
+    "Mengingatkan para pemangku kebijakan untuk meningkatkan sarana dan prasarana."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Keduanya bisa dilakukan langsung oleh seorang siswa."
+  },
+  {
+   "n": 22,
+   "type": "pg",
+   "stimulus": "<p>“Ceritamu seram sekali, Nia. Apakah menurutmu peristiwa itu benar-benar akan terjadi?” tanya salah satu temanku.</p><p>Aku lalu mengangguk pelan. “Ya, bisa saja. Jika manusia tidak pandai merawat alamnya.”</p><p>“Eh? Yang benar saja. Aku gak bisa bayangin gimana jadinya kalau kita minum air limbah.” Kali ini, Rini, si sekretaris OSIS yang berkomentar.</p><p>Aku tersenyum tipis sambil duduk di hadapan teman-temanku. Sepertinya aku punya ide untuk membuat mereka sadar kalau selama ini kami juga sudah mengabaikan lingkungan. Yah, benar. Saat ini aku sedang berusaha menyadarkan teman-temanku, bahwa selama ini kami sudah menelantarkan lingkungan hijau sekolahku dengan sia-sia.</p><p>“Tapi menurutku, Rin, kita semua harus siap-siap untuk segala kemungkinan seperti yang terjadi di cerita itu.”</p><p>“Jangan menakuti kami, Nia. Itu sama sekali tidak lucu,” protes teman-temanku.</p><p>Aku tertawa pelan, “Hey, bagaimana mungkin aku tak berpikir seperti itu jika keadaan yang kita hadapi seperti ini. Lihat? Sekarang sampah mulai lagi bertebaran di sekitar kita. Bunga-bunga yang awalnya tumbuh dengan indah sekarang kering kerontang. Bahkan, pohon-pohon yang sudah susah payah ditanam sekolah, tidak ada satu pun yang mau merawatnya atau setidaknya hanya sekadar untuk menjaganya.” Teman-temanku terdiam. Mata mereka menatapku penuh arti.</p><p><i>Dea Rizka, Sahabat Bumi</i></p>",
+   "question": "Di bawah ini yang bukan topik pembicaraan antara Nia dan teman-temannya adalah …",
+   "options": [
+    "Prediksi masa depan jika alam tidak terawat.",
+    "Ketidakpedulian warga sekolah terhadap lingkungan.",
+    "Ketakutan teman-teman Nia jika lingkungan tidak terawat.",
+    "Nia dan teman-temannya harus minum air limbah karena kurangnya air bersih."
+   ],
+   "answer": 3,
+   "explain": "Air limbah hanya disebut sebagai bayangan masa depan, bukan kejadian."
+  },
+  {
+   "n": 23,
+   "type": "pg",
+   "stimulus": "<p>“Ceritamu seram sekali, Nia. Apakah menurutmu peristiwa itu benar-benar akan terjadi?” tanya salah satu temanku.</p><p>Aku lalu mengangguk pelan. “Ya, bisa saja. Jika manusia tidak pandai merawat alamnya.”</p><p>“Eh? Yang benar saja. Aku gak bisa bayangin gimana jadinya kalau kita minum air limbah.” Kali ini, Rini, si sekretaris OSIS yang berkomentar.</p><p>Aku tersenyum tipis sambil duduk di hadapan teman-temanku. Sepertinya aku punya ide untuk membuat mereka sadar kalau selama ini kami juga sudah mengabaikan lingkungan. Yah, benar. Saat ini aku sedang berusaha menyadarkan teman-temanku, bahwa selama ini kami sudah menelantarkan lingkungan hijau sekolahku dengan sia-sia.</p><p>“Tapi menurutku, Rin, kita semua harus siap-siap untuk segala kemungkinan seperti yang terjadi di cerita itu.”</p><p>“Jangan menakuti kami, Nia. Itu sama sekali tidak lucu,” protes teman-temanku.</p><p>Aku tertawa pelan, “Hey, bagaimana mungkin aku tak berpikir seperti itu jika keadaan yang kita hadapi seperti ini. Lihat? Sekarang sampah mulai lagi bertebaran di sekitar kita. Bunga-bunga yang awalnya tumbuh dengan indah sekarang kering kerontang. Bahkan, pohon-pohon yang sudah susah payah ditanam sekolah, tidak ada satu pun yang mau merawatnya atau setidaknya hanya sekadar untuk menjaganya.” Teman-temanku terdiam. Mata mereka menatapku penuh arti.</p><p><i>Dea Rizka, Sahabat Bumi</i></p>",
+   "question": "Jika pepohonan terawat dengan baik, apakah hal yang ditakuti teman-teman Nia akan terjadi?",
+   "options": [
+    "Ya, karena siklus air tidak akan berjalan seperti sekarang.",
+    "Tidak, karena pepohonan dapat menyimpan cadangan air bersih.",
+    "Ya, karena pepohonan tidak dapat membersihkan air limbah.",
+    "Tidak, karena pabrik akan berkurang jika lahan ditanami pohon."
+   ],
+   "answer": 1,
+   "explain": "Pohon yang terawat menyimpan cadangan air bersih."
+  },
+  {
+   "n": 24,
+   "type": "table",
+   "stimulus": "<p>“Ceritamu seram sekali, Nia. Apakah menurutmu peristiwa itu benar-benar akan terjadi?” tanya salah satu temanku.</p><p>Aku lalu mengangguk pelan. “Ya, bisa saja. Jika manusia tidak pandai merawat alamnya.”</p><p>“Eh? Yang benar saja. Aku gak bisa bayangin gimana jadinya kalau kita minum air limbah.” Kali ini, Rini, si sekretaris OSIS yang berkomentar.</p><p>Aku tersenyum tipis sambil duduk di hadapan teman-temanku. Sepertinya aku punya ide untuk membuat mereka sadar kalau selama ini kami juga sudah mengabaikan lingkungan. Yah, benar. Saat ini aku sedang berusaha menyadarkan teman-temanku, bahwa selama ini kami sudah menelantarkan lingkungan hijau sekolahku dengan sia-sia.</p><p>“Tapi menurutku, Rin, kita semua harus siap-siap untuk segala kemungkinan seperti yang terjadi di cerita itu.”</p><p>“Jangan menakuti kami, Nia. Itu sama sekali tidak lucu,” protes teman-temanku.</p><p>Aku tertawa pelan, “Hey, bagaimana mungkin aku tak berpikir seperti itu jika keadaan yang kita hadapi seperti ini. Lihat? Sekarang sampah mulai lagi bertebaran di sekitar kita. Bunga-bunga yang awalnya tumbuh dengan indah sekarang kering kerontang. Bahkan, pohon-pohon yang sudah susah payah ditanam sekolah, tidak ada satu pun yang mau merawatnya atau setidaknya hanya sekadar untuk menjaganya.” Teman-temanku terdiam. Mata mereka menatapku penuh arti.</p><p><i>Dea Rizka, Sahabat Bumi</i></p>",
+   "question": "Bandingkan sikap Nia dan teman-temannya.",
+   "cols": [
+    "Nia",
+    "Teman",
+    "Keduanya"
+   ],
+   "rows": [
+    {
+     "t": "Peduli terhadap lingkungan di sekolah mereka",
+     "a": 0
+    },
+    {
+     "t": "Memiliki ide untuk mengatasi masalah yang dihadapi",
+     "a": 0
+    },
+    {
+     "t": "Mengajak orang di sekitar melakukan gerakan perbaikan",
+     "a": 0
+    },
+    {
+     "t": "Khawatir kondisi masa depan akan memburuk",
+     "a": 2
+    },
+    {
+     "t": "Takut saat mendengar cerita yang belum tentu terjadi",
+     "a": 1
+    }
+   ],
+   "explain": "Nia yang peduli, punya ide, dan mengajak; kekhawatiran dirasakan keduanya; rasa takut muncul pada teman-temannya."
+  },
+  {
+   "n": 25,
+   "type": "table",
+   "stimulus": "<p>Dina : “Halo Win, besok pagi kan libur sekolah. Kamu ada waktu nggak untuk nemenin aku ke rumah tanteku?”</p><p>Winda : “Besok? Emangnya kamu ada perlu apa ke rumah tante kamu?”</p><p>Dina : “Aku disuruh ibuku nganterin barang titipan tanteku.”</p><p>Winda : “Emangnya barang apa?”</p><p>Dina : “Aku belum tahu. Entah apa barangnya. Gimana, kamu besok bisa apa nggak?”</p><p>Winda : “Ya sudah, besok aku anterin kamu. Mau pergi jam berapa? Aku ke rumah kamu atau kamu yang ke rumahku?”</p><p>Dina : “Jam 8 atau jam 9. Kalau kamu mau, mending kamu aja yang ke rumah aku.”</p><p>Winda : “Ya sudah, besok jam 8.30 aku ke rumah kamu, terus kita langsung ke rumah tante kamu.”</p><p>Keesokan harinya, Winda dan Dina berangkat menuju rumah tante Dina yang jaraknya sekitar 20 km dari rumah Dina. Di tengah perjalanan, ban motor yang dikendarai Dina bocor.</p><p>Dhussss... bunyi ban motor Dina</p><p>Dina : “Aduh... gimana nih, bannya bocor.”</p><p>Winda : “Nggak ada bengkel tambal ban lagi di sini.”</p><p>Mereka berdua pun mendorong motor tersebut. Keringat membasahi tubuh mereka. Setelah hampir 30 menit mendorong motor, tiba-tiba ada sebuah mobil boks yang menghampiri mereka. Pengendara mobil boks itu menawarkan jasa pengangkutan motor hingga ke bengkel terdekat kepada Dina.</p><p>Sopir mobil boks : “Kenapa, Neng? Bannya bocor, ya?”</p><p>Dina : “Iya. Bisa minta tolong angkutin motor aku sampai bengkel nggak?”</p><p>Sopir mobil boks : “Bisa saja, tapi kasih ongkos 100 ribu, ya?”</p><p>Dina : “Mahal amat, Bang. Lima puluh ribu aja, ya?”</p><p>Sopir mobil boks : “Murah amat, Neng. Ya, sudah kalau nggak mau.”</p><p>Sopir mobil boks itu menolak, alhasil Dina dan Winda harus meneruskan mendorong motor mereka.</p><p><b>Bukti pendukung:</b><br>A. Di tengah perjalanan, ban motor yang dikendarai Dina bocor.<br>B. Keesokan harinya, Winda dan Dina berangkat menuju rumah tante Dina.<br>C. Pengendara mobil boks menawarkan jasa mengangkut motor ke bengkel terdekat.</p>",
+   "question": "Pasangkan latar dengan bukti pendukungnya.",
+   "cols": [
+    "A",
+    "B",
+    "C"
+   ],
+   "rows": [
+    {
+     "t": "Di rumah",
+     "a": 1
+    },
+    {
+     "t": "Di mobil",
+     "a": 2
+    },
+    {
+     "t": "Di jalan",
+     "a": 0
+    }
+   ],
+   "explain": "Di rumah → B, di mobil → C, di jalan → A."
+  }
+ ]
+},
+{
+ "id": "tka-qr-num",
+ "nama": "Latihan Numerasi SMP",
+ "subject": "mtk",
+ "tanggal": "Januari 2027",
+ "asal": "QR3 Soal Numerasi SMP/MTs",
+ "catatan": "Soal nomor 17 tidak dimasukkan; beberapa kunci buku sudah dikoreksi.",
+ "soal": [
+  {
+   "n": 1,
+   "type": "pg",
+   "stimulus": "",
+   "question": "Taksiran terbaik untuk <sup>3,25 × 6,81</sup>&frasl;<sub>11,07</sub> adalah …",
+   "options": [
+    "<sup>3×6</sup>&frasl;<sub>11</sub>",
+    "<sup>3×7</sup>&frasl;<sub>11</sub>",
+    "<sup>3×6</sup>&frasl;<sub>12</sub>",
+    "<sup>3×7</sup>&frasl;<sub>12</sub>"
+   ],
+   "answer": 1,
+   "explain": "3,25 ≈ 3; 6,81 ≈ 7; 11,07 ≈ 11."
+  },
+  {
+   "n": 2,
+   "type": "pg",
+   "stimulus": "",
+   "question": "Bilangan yang sama dengan <sup>4</sup>&frasl;<sub>5</sub> adalah …",
+   "options": [
+    "0,2",
+    "0,45",
+    "0,54",
+    "0,8"
+   ],
+   "answer": 3,
+   "explain": "4 ÷ 5 = 0,8."
+  },
+  {
+   "n": 3,
+   "type": "multi",
+   "stimulus": "<p>Bilangan A = 11,03. B dua kali C. C 2,13 lebihnya dari D. A 3,79 lebihnya dari E. E dua kurangnya dari B.</p>",
+   "question": "Tentukan pernyataan yang benar.",
+   "options": [
+    "A merupakan bilangan terbesar.",
+    "B lebih besar dari jumlah D dan E.",
+    "Selisih bilangan terbesar dan terkecil adalah 8,54.",
+    "C merupakan bilangan terkecil."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "E = 11,03 − 3,79 = 7,24; B = E + 2 = 9,24; C = B ÷ 2 = 4,62; D = C − 2,13 = 2,49."
+  },
+  {
+   "n": 4,
+   "type": "table",
+   "stimulus": "<p>IMT = berat badan (kg) ÷ (tinggi badan (m))². Kategori: di bawah 18,5 kurang; 18,5–22,9 normal; 23–29,9 berlebih; 30 ke atas obesitas.</p><table class=\"tka__data\"><tr><td>Nama</td><td>Berat (kg)</td><td>Tinggi (m)</td></tr><tr><td>Akira</td><td>68</td><td>1,5</td></tr><tr><td>Bintang</td><td>62</td><td>1,7</td></tr><tr><td>Cintya</td><td>48</td><td>1,6</td></tr><tr><td>Dhika</td><td>71</td><td>1,7</td></tr><tr><td>Elora</td><td>32</td><td>1,4</td></tr></table>",
+   "question": "Tentukan kategori berat badan tiap orang.",
+   "cols": [
+    "Kurang",
+    "Normal",
+    "Berlebih",
+    "Obesitas"
+   ],
+   "rows": [
+    {
+     "t": "Akira",
+     "a": 3
+    },
+    {
+     "t": "Bintang",
+     "a": 1
+    },
+    {
+     "t": "Cintya",
+     "a": 1
+    },
+    {
+     "t": "Dhika",
+     "a": 2
+    },
+    {
+     "t": "Elora",
+     "a": 0
+    }
+   ],
+   "explain": "IMT: Akira 30,2; Bintang 21,5; Cintya 18,8; Dhika 24,6; Elora 16,3."
+  },
+  {
+   "n": 5,
+   "type": "multi",
+   "stimulus": "<p>Kebutuhan kalori = BMR × angka aktivitas.</p><p>BMR laki-laki: 88,4 + 13,4 × berat + 4,8 × tinggi (cm) − 5,68 × usia.<br>BMR wanita: 447,6 + 9,25 × berat + 3,10 × tinggi (cm) − 4,33 × usia.</p><p>Trisha (wanita): 18 tahun, 48 kg, 153 cm, aktivitas 1,7.<br>Pratama (laki-laki): 33 tahun, 71 kg, 168 cm, aktivitas 1,5.</p>",
+   "question": "Pernyataan yang benar adalah …",
+   "options": [
+    "Kebutuhan kalori Pratama lebih besar daripada Trisha.",
+    "Kebutuhan kalori Trisha 2.190 kkal (dibulatkan ke satuan).",
+    "Kebutuhan kalori Pratama lebih dari 2.500 kkal.",
+    "Selisih kebutuhan kalori mereka lebih dari 300 kkal."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explain": "Trisha ≈ 2.190 kkal, Pratama ≈ 2.488 kkal, selisih ≈ 299 kkal."
+  },
+  {
+   "n": 6,
+   "type": "table",
+   "stimulus": "<p>Suhu di Moskow (°C):</p><table class=\"tka__data\"><tr><td>Senin</td><td>−4,06</td></tr><tr><td>Selasa</td><td>−3,57</td></tr><tr><td>Rabu</td><td>2,15</td></tr><tr><td>Kamis</td><td>1,08</td></tr><tr><td>Jumat</td><td>−9,29</td></tr><tr><td>Sabtu</td><td>4,23</td></tr><tr><td>Minggu</td><td>−5,56</td></tr></table>",
+   "question": "Tentukan Benar atau Salah.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Suhu paling rendah terjadi pada hari Kamis.",
+     "a": 1
+    },
+    {
+     "t": "Suhu paling tinggi terjadi pada hari Sabtu.",
+     "a": 0
+    },
+    {
+     "t": "Selisih suhu tertinggi dan terendah seminggu adalah 13,52°C.",
+     "a": 0
+    },
+    {
+     "t": "Selisih suhu Senin dan Rabu adalah 1,91°C.",
+     "a": 1
+    }
+   ],
+   "explain": "Terendah Jumat (−9,29), tertinggi Sabtu (4,23). Senin ke Rabu selisih 6,21."
+  },
+  {
+   "n": 7,
+   "type": "multi",
+   "stimulus": "",
+   "question": "Pertumbuhan ekonomi negara X diprediksi antara −2% sampai 0,6%. Manakah yang sesuai?",
+   "options": [
+    "−2,01%",
+    "<sup>3</sup>&frasl;<sub>4</sub>%",
+    "<sup>1</sup>&frasl;<sub>3</sub>%",
+    "0,58%",
+    "0,06%"
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explain": "1/3% ≈ 0,33% masih di dalam rentang; −2,01% dan 3/4% = 0,75% di luar."
+  },
+  {
+   "n": 8,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-numerasi/kerak-bumi.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/kerak-bumi.png\" alt=\"Diagram lingkaran komposisi unsur di kerak bumi\" loading=\"lazy\"></a>",
+   "question": "Pernyataan yang benar adalah …",
+   "options": [
+    "Unsur terbanyak di kerak bumi adalah oksigen.",
+    "Kalium di kerak bumi lebih banyak daripada natrium.",
+    "Satu perdua puluh unsur di kerak bumi adalah besi.",
+    "Persentase unsur lainnya sama dengan selisih persentase kalsium dan magnesium."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explain": "Besi 5% = 1/20; natrium 2,8% > kalium 2,6%; 3,6% − 2,1% = 1,5%."
+  },
+  {
+   "n": 9,
+   "type": "pg",
+   "stimulus": "<a href=\"soal/qr-numerasi/kerak-bumi.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/kerak-bumi.png\" alt=\"Diagram lingkaran komposisi unsur di kerak bumi\" loading=\"lazy\"></a>",
+   "question": "Persentase unsur aluminium di kerak bumi adalah …",
+   "options": [
+    "7,1%",
+    "8,1%",
+    "8,9%",
+    "9,1%"
+   ],
+   "answer": 1,
+   "explain": "100% dikurangi semua unsur lain = 8,1%."
+  },
+  {
+   "n": 10,
+   "type": "pg",
+   "stimulus": "<p>Tedi membuat diagram persentase waktu untuk aktivitas selama 5 hari sekolah. Ia menyimpulkan bahwa ia menghabiskan waktu 48 jam untuk bersekolah dan mengerjakan tugas.</p><a href=\"soal/qr-numerasi/tedi.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/tedi.png\" alt=\"Diagram lingkaran aktivitas Tedi\" loading=\"lazy\"></a>",
+   "question": "Kesimpulan Tedi …",
+   "options": [
+    "tidak benar, karena <sup>1</sup>&frasl;<sub>4</sub> dari 120 adalah 30",
+    "tidak benar, karena 40% dari 24 adalah 9,6",
+    "benar, karena 40% dari 120 adalah 48",
+    "benar, karena <sup>1</sup>&frasl;<sub>4</sub> dari 192 adalah 48"
+   ],
+   "answer": 2,
+   "explain": "Sekolah dan tugas 40% dari 5 × 24 = 120 jam, yaitu 48 jam."
+  },
+  {
+   "n": 11,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-numerasi/hewan.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/hewan.png\" alt=\"Rata-rata kecepatan lari hewan dan manusia\" loading=\"lazy\"></a>",
+   "question": "Hewan mana yang rata-rata kecepatan larinya lebih dari 20 m/detik?",
+   "options": [
+    "Burung unta",
+    "Kuda",
+    "Kucing",
+    "Anjing",
+    "Citah"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explain": "20 m/detik = 72 km/jam. Hanya kuda (88) dan citah (98)."
+  },
+  {
+   "n": 12,
+   "type": "table",
+   "stimulus": "<p>Ayah akan membuat bak mandi berukuran sama di setiap sisinya, dengan panjang sisi tidak kurang dari 1 m dan tidak lebih dari 1,5 m.</p>",
+   "question": "Daya tampung maksimum bak mandi (liter): mungkin atau tidak?",
+   "cols": [
+    "Mungkin",
+    "Tidak"
+   ],
+   "rows": [
+    {
+     "t": "729",
+     "a": 1
+    },
+    {
+     "t": "1.024",
+     "a": 0
+    },
+    {
+     "t": "1.728",
+     "a": 0
+    },
+    {
+     "t": "2.197",
+     "a": 0
+    },
+    {
+     "t": "3.375",
+     "a": 0
+    }
+   ],
+   "explain": "Volume kubus bersisi 1–1,5 m ada di antara 1.000 dan 3.375 liter, jadi 1.024 juga mungkin. (Buku menandainya tidak mungkin.)"
+  },
+  {
+   "n": 13,
+   "type": "table",
+   "stimulus": "<p>Keran dengan debit 0,25 liter per detik mengisi satu ember hingga penuh dalam 1 menit 40 detik. Air ember itu dipakai untuk mengisi bak mandi berukuran 1 m × 1 m × 1 m.</p>",
+   "question": "Tentukan Benar atau Salah.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Untuk mengisi ember hingga penuh dibutuhkan 100 detik.",
+     "a": 0
+    },
+    {
+     "t": "Ember tersebut mampu menampung 20 liter air.",
+     "a": 1
+    },
+    {
+     "t": "Bak mandi bervolume 1.000 liter.",
+     "a": 0
+    },
+    {
+     "t": "Untuk memenuhi bak mandi diperlukan 40 ember air.",
+     "a": 0
+    },
+    {
+     "t": "Bak mandi dapat diisi penuh dari keran dalam waktu kurang dari 1 jam.",
+     "a": 1
+    }
+   ],
+   "explain": "Ember 25 liter; bak 1.000 liter = 40 ember = 4.000 detik (lebih dari 1 jam)."
+  },
+  {
+   "n": 14,
+   "type": "pg",
+   "stimulus": "<p>Rudi dan Safira membaca buku yang sama, mulai dari halaman yang berbeda.</p><a href=\"soal/qr-numerasi/rudi-safira.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/rudi-safira.png\" alt=\"Catatan membaca Rudi dan grafik membaca Safira\" loading=\"lazy\"></a>",
+   "question": "Siapakah yang membaca lebih cepat?",
+   "options": [
+    "Rudi",
+    "Safira",
+    "Sama cepat"
+   ],
+   "answer": 0,
+   "explain": "Rudi 46 halaman per jam, Safira 40 halaman per jam."
+  },
+  {
+   "n": 15,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/jaring.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/jaring.png\" alt=\"Bangun ruang 1 sampai 4 dan jaring-jaring A sampai E\" loading=\"lazy\"></a>",
+   "question": "Pasangkan bangun ruang (1–4) dengan jaring-jaringnya (A–E).",
+   "cols": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "rows": [
+    {
+     "t": "Bangun 1",
+     "a": 2
+    },
+    {
+     "t": "Bangun 2",
+     "a": 4
+    },
+    {
+     "t": "Bangun 3",
+     "a": 3
+    },
+    {
+     "t": "Bangun 4",
+     "a": 0
+    }
+   ],
+   "explain": "Kerucut → C, limas segiempat → E, limas segienam → D, limas segitiga → A."
+  },
+  {
+   "n": 16,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-numerasi/taman-median.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/taman-median.png\" alt=\"Taman median berbentuk segitiga siku-siku\" loading=\"lazy\"></a><p>Diinginkan a : b = 16 : 9 dan lebar jalan setapak 1 m.</p>",
+   "question": "Pernyataan yang benar adalah …",
+   "options": [
+    "Panjang sisi taman median adalah 3 m, 4 m, dan 5 m.",
+    "Panjang jalan setapak adalah 2,4 m.",
+    "Daerah yang bisa ditanami rumput kurang dari 5 m².",
+    "Dibutuhkan pagar sepanjang 12 m mengelilingi taman dengan menyisakan ruang untuk menyeberang."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explain": "Sisi miring 5 m, jalan = tinggi segitiga 2,4 m, rumput 6 − 2,4 = 3,6 m². Keliling 12 m, jadi dengan celah pagar kurang dari 12 m."
+  },
+  {
+   "n": 17,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/denah.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/denah.png\" alt=\"Denah rumah keluarga Bian\" loading=\"lazy\"></a><p>Satuan pada denah adalah sentimeter.</p>",
+   "question": "Setujukah kamu dengan daftar belanja Bian?",
+   "cols": [
+    "Setuju",
+    "Tidak"
+   ],
+   "rows": [
+    {
+     "t": "Karpet 400 cm × 600 cm untuk ruang tidur utama.",
+     "a": 1
+    },
+    {
+     "t": "Keramik seluas 67,8 m² untuk lantai rumah (termasuk teras), kecuali kamar mandi, taman, dan parkir.",
+     "a": 0
+    },
+    {
+     "t": "Rumput seluas 20,2 m² untuk tanah di taman.",
+     "a": 0
+    }
+   ],
+   "explain": "Ruang tidur utama hanya 300 cm × 400 cm, jadi karpetnya terlalu besar."
+  },
+  {
+   "n": 18,
+   "type": "pg",
+   "stimulus": "<p>Botol bekas berdiameter 6 cm dipotong sehingga tersisa bentuk tabung setinggi 16 cm. Kertas kado ditempelkan ke sekeliling potongan botol (π = 3,14).</p><a href=\"soal/qr-numerasi/botol.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/botol.png\" alt=\"Tabung berbalut kertas kado\" loading=\"lazy\"></a>",
+   "question": "Luas kertas kado yang dibutuhkan adalah … cm²",
+   "options": [
+    "301,44",
+    "150,72",
+    "96",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "Luas selimut tabung = π × d × t = 3,14 × 6 × 16 = 301,44 cm². (Kunci buku 150,72 salah hitung.)"
+  },
+  {
+   "n": 19,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/rute.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/rute.png\" alt=\"Rute rumah Jihan ke rumah Sarah\" loading=\"lazy\"></a>",
+   "question": "Setuju atau tidak?",
+   "cols": [
+    "Setuju",
+    "Tidak"
+   ],
+   "rows": [
+    {
+     "t": "Jarak lewat Jalan Kenanga adalah 390 m.",
+     "a": 0
+    },
+    {
+     "t": "Jihan: lebih baik lewat Jalan Mawar dan Anggrek karena paling dekat.",
+     "a": 1
+    },
+    {
+     "t": "Sarah: lebih memilih Jalan Kenanga karena paling dekat.",
+     "a": 0
+    }
+   ],
+   "explain": "Kenanga = √(360² + 150²) = 390 m; Mawar + Anggrek = 510 m."
+  },
+  {
+   "n": 20,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-numerasi/kolam.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/kolam.png\" alt=\"Kolam renang 30 m x 15 m dengan kedalaman 1 m sampai 5 m\" loading=\"lazy\"></a>",
+   "question": "Pernyataan yang benar adalah …",
+   "options": [
+    "Kolam dapat menampung air hingga 1.350 m³.",
+    "1.800 m³ air tidak cukup untuk mengisi setengah kolam.",
+    "Dinding kolam yang perlu dikeramik seluas 270 m²."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Volume = 30 × 15 × (1 + 5)/2 = 1.350 m³. Dinding = 90 + 90 + 15 + 75 = 270 m²."
+  },
+  {
+   "n": 21,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-numerasi/kubus.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/kubus.png\" alt=\"Bentuk A, B, C, dan D dari kubus satuan\" loading=\"lazy\"></a>",
+   "question": "Ada 40 kubus satuan yang dibagi sama banyak ke Andi dan Sani. Pernyataan yang benar adalah …",
+   "options": [
+    "Kubus Andi cukup untuk membuat bentuk A dan C.",
+    "Kubus Sani cukup untuk membuat bentuk C dan D.",
+    "Kubus Andi cukup untuk membuat bentuk A, B, dan D.",
+    "Jumlah kubus Andi dan Sani cukup untuk membuat A, B, C, dan D."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explain": "A = 8, B = 8, C = 8, D = 9. Masing-masing punya 20 kubus."
+  },
+  {
+   "n": 22,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/atk.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/atk.png\" alt=\"Grafik penjualan empat barang\" loading=\"lazy\"></a><p>Pulpen paling sering terjual, penghapus paling sedikit. Pensil terjual lebih banyak daripada penggaris.</p>",
+   "question": "Pasangkan barang dengan banyaknya yang terjual.",
+   "cols": [
+    "40",
+    "80",
+    "120",
+    "140"
+   ],
+   "rows": [
+    {
+     "t": "Pulpen",
+     "a": 3
+    },
+    {
+     "t": "Penghapus",
+     "a": 0
+    },
+    {
+     "t": "Pensil",
+     "a": 2
+    },
+    {
+     "t": "Penggaris",
+     "a": 1
+    }
+   ],
+   "explain": "Batang tertinggi pulpen, terendah penghapus; pensil di atas penggaris."
+  },
+  {
+   "n": 23,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/kaus.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/kaus.png\" alt=\"Diagram batang kaus terjual per ukuran\" loading=\"lazy\"></a><p>Harga per kaus: S Rp179.500, M Rp195.000, L Rp209.400, XL Rp224.400.</p>",
+   "question": "Tentukan Benar atau Salah.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Kaus XL menghasilkan pendapatan paling besar.",
+     "a": 0
+    },
+    {
+     "t": "Kaus S menghasilkan pendapatan paling kecil.",
+     "a": 0
+    },
+    {
+     "t": "Pendapatan kaus M lebih besar daripada kaus L.",
+     "a": 0
+    },
+    {
+     "t": "Pendapatan XL lebih banyak Rp265.000 daripada M.",
+     "a": 1
+    }
+   ],
+   "explain": "S 5.385.000; M 16.575.000; L 12.564.000; XL 16.830.000. Selisih XL − M = 255.000."
+  },
+  {
+   "n": 24,
+   "type": "pg",
+   "stimulus": "<p>Kue mangkok yang terjual:</p><table class=\"tka__data\"><tr><td>Kayla</td><td>7</td></tr><tr><td>Adhinata</td><td>11</td></tr><tr><td>Bakti</td><td>10</td></tr><tr><td>Fauzan</td><td>10</td></tr><tr><td>Charli</td><td>11</td></tr><tr><td>Bagaskoro</td><td>5</td></tr><tr><td>Nadya</td><td>16</td></tr></table>",
+   "question": "Pernyataan yang benar adalah …",
+   "options": [
+    "Median penjualan adalah 11.",
+    "Rata-rata penjualan adalah 10.",
+    "Nilai yang sering muncul adalah 11.",
+    "Rata-rata kurang dari median."
+   ],
+   "answer": 1,
+   "explain": "Jumlah 70 ÷ 7 = 10. Median 10, modusnya 10 dan 11."
+  },
+  {
+   "n": 25,
+   "type": "table",
+   "stimulus": "<p>Banyak anggota keluarga dari 20 keluarga:</p><table class=\"tka__data\"><tr><td>6</td><td>4</td><td>3</td><td>5</td><td>7</td></tr><tr><td>2</td><td>8</td><td>4</td><td>4</td><td>3</td></tr><tr><td>10</td><td>8</td><td>6</td><td>6</td><td>4</td></tr><tr><td>4</td><td>2</td><td>5</td><td>4</td><td>5</td></tr></table>",
+   "question": "Tentukan Benar atau Salah.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Rata-rata banyak anggota keluarga adalah 4.",
+     "a": 1
+    },
+    {
+     "t": "Modus banyak anggota keluarga adalah 4.",
+     "a": 0
+    },
+    {
+     "t": "Jika satu keluarga beranggota 5 ternyata beranggota 4, mediannya 4.",
+     "a": 0
+    }
+   ],
+   "explain": "Rata-rata 100 ÷ 20 = 5."
+  },
+  {
+   "n": 26,
+   "type": "table",
+   "stimulus": "<p><b>Blok mainan kayu Tantan</b></p><a href=\"soal/qr-numerasi/blok.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/blok.png\" alt=\"40 blok berbentuk tabung, kubus, dan piramida berwarna putih dan hitam\" loading=\"lazy\"></a><p>Tantan mengambil satu blok, lalu penjaga dengan mata tertutup menebak warnanya.</p>",
+   "question": "Tentukan Benar atau Salah.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Jika penjaga menebak warna putih, peluang benarnya <sup>1</sup>&frasl;<sub>3</sub>.",
+     "a": 1
+    },
+    {
+     "t": "Peluang tebakan benar <sup>1</sup>&frasl;<sub>10</sub> jika penjaga menebak kubus hitam.",
+     "a": 0
+    },
+    {
+     "t": "Peluang menebak tabung hitam lebih besar daripada piramida putih.",
+     "a": 0
+    }
+   ],
+   "explain": "Putih 20 dari 40 (1/2); kubus hitam 4/40; tabung hitam 12/40, piramida putih 5/40."
+  },
+  {
+   "n": 27,
+   "type": "multi",
+   "stimulus": "<p><b>Blok mainan kayu Tantan</b></p><a href=\"soal/qr-numerasi/blok.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/blok.png\" alt=\"40 blok berbentuk tabung, kubus, dan piramida berwarna putih dan hitam\" loading=\"lazy\"></a><p>Tantan mengambil satu blok, lalu penjaga dengan mata tertutup menebak warnanya.</p>",
+   "question": "Seorang pengunjung menyebut blok yang diambil berbentuk kubus. Kesimpulan yang benar adalah …",
+   "options": [
+    "Agar peluangnya besar, penjaga harus menebak putih.",
+    "Agar peluangnya besar, penjaga harus menebak hitam.",
+    "Menebak putih lebih besar peluangnya daripada hitam.",
+    "Menebak putih sama besar peluangnya dengan hitam."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Dari 16 kubus, 12 putih dan 4 hitam."
+  },
+  {
+   "n": 28,
+   "type": "table",
+   "stimulus": "<p>Tinggi badan 9 pemain (cm): 145, 147, 146, 145, 147, 147, 146, 149, 150. Jaka (151 cm) bergabung ke tim.</p>",
+   "question": "Apakah ukuran pemusatan berubah atau tetap?",
+   "cols": [
+    "Berubah",
+    "Tetap"
+   ],
+   "rows": [
+    {
+     "t": "Rata-rata",
+     "a": 0
+    },
+    {
+     "t": "Median",
+     "a": 1
+    },
+    {
+     "t": "Modus",
+     "a": 1
+    }
+   ],
+   "explain": "Rata-rata naik; median dan modus tetap 147."
+  },
+  {
+   "n": 29,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/pemutar.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/pemutar.png\" alt=\"Papan pemutar berisi 10 bilangan\" loading=\"lazy\"></a>",
+   "question": "Papan pemutar diputar sekali. Benar atau Salah?",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Tiap bilangan memiliki peluang sama untuk ditunjuk.",
+     "a": 0
+    },
+    {
+     "t": "Peluang bilangan ganjil lebih besar daripada genap.",
+     "a": 0
+    },
+    {
+     "t": "Kejadian paling mungkin adalah tertunjuk bilangan prima.",
+     "a": 1
+    }
+   ],
+   "explain": "Ada 10 juring: 7 ganjil, 3 genap; prima hanya 5."
+  },
+  {
+   "n": 30,
+   "type": "pg",
+   "stimulus": "",
+   "question": "Jika p bilangan antara 7 dan 10, maka p + 4 terletak di antara …",
+   "options": [
+    "3 dan 6",
+    "10 dan 13",
+    "11 dan 14",
+    "28 dan 40"
+   ],
+   "answer": 2,
+   "explain": "7 + 4 = 11 dan 10 + 4 = 14."
+  },
+  {
+   "n": 31,
+   "type": "table",
+   "stimulus": "<p>Luas trapesium dengan sisi sejajar tetap:</p><table class=\"tka__data\"><tr><td>Tinggi (cm)</td><td>3</td><td>5</td><td>7</td><td>9</td></tr><tr><td>Luas (cm²)</td><td>10,5</td><td>17,5</td><td>24,5</td><td>31,5</td></tr></table>",
+   "question": "Tentukan Benar atau Salah.",
+   "cols": [
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    {
+     "t": "Jika x = jumlah sisi sejajar, x memenuhi 9x = 31,5.",
+     "a": 1
+    },
+    {
+     "t": "Jumlah sisi sejajar trapesium adalah 3,5 cm.",
+     "a": 1
+    },
+    {
+     "t": "Jika tingginya 15 cm, luasnya 52,5 cm².",
+     "a": 0
+    }
+   ],
+   "explain": "Luas = x × t ÷ 2, jadi 9x = 63 dan x = 7."
+  },
+  {
+   "n": 32,
+   "type": "multi",
+   "stimulus": "<a href=\"soal/qr-numerasi/perpustakaan.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/perpustakaan.png\" alt=\"Diagram kunjungan dan peminjaman perpustakaan\" loading=\"lazy\"></a>",
+   "question": "Kesimpulan yang benar adalah …",
+   "options": [
+    "Siswa yang berkunjung sebanyak 300 orang.",
+    "Persentase pengunjung perempuan 56,67%.",
+    "Buku teks pelajaran dan buku soal yang dipinjam 210 buku.",
+    "Peminjaman buku teks pelajaran lebih besar daripada buku sastra."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explain": "Pengunjung 130 + 170 = 300; 70% × 300 = 210; teks dan sastra sama-sama 30%."
+  },
+  {
+   "n": 33,
+   "type": "table",
+   "stimulus": "<a href=\"soal/qr-numerasi/perpustakaan.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/perpustakaan.png\" alt=\"Diagram kunjungan dan peminjaman perpustakaan\" loading=\"lazy\"></a>",
+   "question": "Satu pengunjung dipilih acak. Pasangkan dengan nilai peluangnya.",
+   "cols": [
+    "13/30",
+    "5/12",
+    "13/60",
+    "1/12"
+   ],
+   "rows": [
+    {
+     "t": "Kelas VII",
+     "a": 2
+    },
+    {
+     "t": "Laki-laki",
+     "a": 0
+    },
+    {
+     "t": "Laki-laki kelas VII",
+     "a": 3
+    }
+   ],
+   "explain": "65/300 = 13/60; 130/300 = 13/30; 25/300 = 1/12."
+  },
+  {
+   "n": 34,
+   "type": "pg",
+   "stimulus": "<a href=\"soal/qr-numerasi/musik.png\" target=\"_blank\" rel=\"noopener\"><img class=\"soal-gambar\" src=\"soal/qr-numerasi/musik.png\" alt=\"Pengguna aplikasi Musikku dan Melody 2017-2020\" loading=\"lazy\"></a>",
+   "question": "Jika kecenderungan ini berlanjut, diprediksi pengguna Musikku sama banyak dengan Melody pada tahun 2024. Setujukah kamu?",
+   "options": [
+    "Setuju",
+    "Tidak setuju"
+   ],
+   "answer": 0,
+   "explain": "Musikku 15 + 10n, Melody 50 + 5n; sama saat n = 7, yaitu 2024."
+  },
+  {
+   "n": 35,
+   "type": "multi",
+   "stimulus": "<p>Tiket normal Rp15.000. Penawaran khusus: daftar Rp77.000, lalu Rp8.000 tiap kunjungan. Dana Andi Rp160.000.</p>",
+   "question": "Kesimpulan yang benar adalah …",
+   "options": [
+    "Persamaan penawaran khusus: d = 77.000 − 8.000h.",
+    "Persamaan tarif normal: d = 15.000h.",
+    "Penawaran khusus baru terasa untung setelah kunjungan ke-11.",
+    "Dengan penawaran khusus dana Andi cukup untuk 10 kali, sehingga ia tidak perlu mengambilnya."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explain": "Penawaran khusus d = 77.000 + 8.000h; titik impas di 11 kunjungan."
+  }
+ ]
+}
+);
